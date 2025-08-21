@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #F2F2F2;
+  font-family:'iranyekan' !important;
+  font-weight: normal;
+  line-height: 1.5;
+  color: #363232;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale; 
+  direction: rtl;
+  height: 100vh;
+  height: 100%;
+  text-align: right !important;
+  overflow-x: hidden;
+  font-size: 12px !important;
+}
+@font-face {
+  font-family:'iranyekan' !important;
+}

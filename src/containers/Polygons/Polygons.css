@@ -1,0 +1,20 @@
+.reset-plgn-cashe {
+    height: 30px;
+    width: 150px;
+}
+
+.plgn-add-btn {
+    width: 98%;
+    text-align: left;
+}
+
+.add-plgn-btn {
+    border: 1px solid #f99d14;
+    border-radius: 50px;
+    color: #f99d14;
+    cursor: pointer;
+}
+
+.plgn-modal {
+    width: 500px;
+}

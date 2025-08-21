@@ -1,0 +1,163 @@
+.MainCounter {
+    width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    border: 1px solid #007752;
+    border-radius: 9px;
+    cursor: pointer;
+    margin-top: 5px;
+    background-color: white;
+}
+.MainContent {
+    padding: 5%;
+}
+.MainBtn {
+    width: 100% !important;
+    height: 35px !important;
+}
+.MainFadeOut{
+    transition: all .5s ease-out;
+    transform-origin: left bottom;
+    transform: scaleY(0);
+    height: 0;
+}
+.MainFadeIn{
+    transition: all .5s ease-out;
+    transform-origin: left bottom;
+    transform: scaleY(1);
+}
+.Cancel {
+    fill: #dc143c !important;
+}
+.Tahvil {
+    fill: #059033 !important;
+}
+.Shobe {
+    fill: #39ff14 !important;
+}
+.Pickup {
+    fill: #1e90ff !important;
+}
+.Takhsis {
+    fill: #ffd800 !important;
+}
+.Taeed {
+    fill: #ffb347 !important;
+}
+.CancelHeader {
+    width: 100%;
+    padding: 5%;
+    text-align: center;
+    background-color: #dc143c;
+    color: white;
+    border-top-right-radius: 9px;
+    border-top-left-radius: 9px;
+}
+.TahvilHeader {
+    width: 100%;
+    padding: 5%;
+    text-align: center;
+    background-color: #059033;
+    color: white;
+    border-top-right-radius: 9px;
+    border-top-left-radius: 9px;
+}
+.ShobeHeader {
+    width: 100%;
+    padding: 5%;
+    text-align: center;
+    background-color: #39ff14;
+    color: white;
+    border-top-right-radius: 9px;
+    border-top-left-radius: 9px;
+}
+.PickupHeader {
+    width: 100%;
+    padding: 5%;
+    text-align: center;
+    background-color: #1e90ff;
+    color: white;
+    border-top-right-radius: 9px;
+    border-top-left-radius: 9px;
+}
+.TakhsisHeader {
+    width: 100%;
+    padding: 5%;
+    text-align: center;
+    background-color: #ffd800;
+    color: white;
+    border-top-right-radius: 9px;
+    border-top-left-radius: 9px;
+}
+.TaeedHeader {
+    width: 100%;
+    padding: 5%;
+    text-align: center;
+    background-color: #ffb347;
+    color: white;
+    border-top-right-radius: 9px;
+    border-top-left-radius: 9px;
+}
+@media (max-width: 1400px) {
+    .small-main-cntnr {
+        display: flex !important;
+    }
+    .small-main-dates {
+        width: 25% !important;
+        flex: 0 0 25% !important;
+        max-width: 25% !important;
+    }
+    .small-main-dates-col {
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
+    }
+}
+@media (max-width: 1290px) {
+    .small-main-cntnr {
+        display: flex !important;
+    }
+    .small-main-dates {
+        width: 50% !important;
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+    }
+    .small-main-dates-col {
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
+    }
+    @media (max-width: 900px) {
+        .small-main-cntnr {
+            display: block !important;
+        }
+        .small-main-dates {
+            width: 100% !important;
+            flex: 0 0 100% !important;
+            max-width: 100% !important;
+        }
+        .small-main-dates-col {
+            flex: 0 0 100% !important;
+            max-width: 100% !important;
+        }
+    }
+    @media (max-width: 499px) {
+        .small-main-cntnr {
+            display: block !important;
+        }
+        .small-main-dates {
+            width: 100% !important;
+            flex: 0 0 100% !important;
+            max-width: 100% !important;
+        }
+        .small-main-dates-col {
+            flex: 0 0 100% !important;
+            max-width: 100% !important;
+        }
+    }
+    .small-col-date-picker {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+        left: 27px !important;
+        margin-top: 10px !important;
+    }
+}

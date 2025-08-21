@@ -1,0 +1,152 @@
+
+@media screen and (max-width: 640px) {
+    .StepsDemo .p-steps {
+        height: 350px;
+    }
+    .StepsDemo .p-steps > ul {
+        flex-direction: column;
+        height: 100%;
+    }
+    .StepsDemo .p-steps > ul .p-steps-item {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        justify-content: center;
+    }
+    .StepsDemo .p-steps > ul .p-steps-item:before {
+        position: static;
+        left: auto;
+        top: auto;
+        margin-top: 0;
+        border-left: 1px solid var(--surface-d);
+        border-top: 0 none;
+        width: auto;
+        height: 100%;
+        margin-left: 1rem;
+    }
+    .StepsDemo .p-steps > ul .p-steps-item .p-menuitem-link {
+        flex-direction: row;
+        overflow: visible;
+    }
+    .StepsDemo .p-steps > ul .p-steps-item .p-menuitem-link .p-steps-title {
+        margin: 0 .5rem 0;
+    }
+    .StepsDemo .p-steps > ul .p-steps-item:last-child {
+        flex-grow: 0;
+    }
+    .StepsDemo .p-steps > ul .p-steps-item:last-child .p-menuitem-link {
+        padding: 0;
+    }
+    .StepsDemo .p-steps > ul .p-steps-item:last-child:before {
+        display: none;
+    }
+}
+        .StepPass :first-child>div {
+            border: 6px solid #f29100 !important;
+            background-color: #f29100 !important;
+        }
+        .Stepper :first-child {
+            width: 60px !important;
+            height: 60px !important;
+            padding:0px !important; 
+            margin-top: -5px !important;
+        }
+        .Receiver :first-child>div {
+            background-image: url(../../../assets/images/receiver.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-color: white !important;
+        }
+        .ReceiverPass :first-child>div {
+            background-image: url(../../../assets/images/receiver.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-color: white !important;
+            border: 5px solid #146b3a !important;
+        }
+        .Sender :first-child>div {
+            background-image: url(../../../assets/images/sender.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-color: white !important;
+        }
+        .SenderPass :first-child>div {
+            background-image: url(../../../assets/images/sender.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-color: white !important;
+            border: 5px solid #146b3a !important;
+        }
+        .Services :first-child>div {
+            background-image: url(../../../assets/images/services.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-color: white !important;
+        }
+        .ServicesPass :first-child>div {
+            background-image: url(../../../assets/images/services.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-color: white !important;
+            border: 5px solid #146b3a !important;
+        }
+        .Confirm :first-child>div {
+            background-image: url(../../../assets/images/confirm.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-color: white !important;
+        }
+        .ConfirmPass :first-child>div {
+            background-image: url(../../../assets/images/confirm.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-color: white !important;
+            border: 5px solid #146b3a !important;
+        }
+        .Parcels :first-child>div {
+            background-image: url(../../../assets/images/parcels.png);
+            background-repeat: no-repeat;
+            background-color: white !important;
+            background-position: center;
+        }
+        .ParcelsPass :first-child>div {
+            background-image: url(../../../assets/images/parcels.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-color: white !important;
+            border: 5px solid #146b3a !important;
+        }
+        /* .Stepper :first-child {
+            width: 19px !important;
+            padding:0px !important;
+        } */
+        .Stepper {
+            width: 80% !important;
+        }
+        .Stepper>div {
+            width: 60px !important;
+            height: 60px !important;
+            padding:0px !important;
+        }
+        .Stepper>div>div:nth-child(2) {
+            width:150px !important;
+            margin-right:-66px !important;
+        }
+        .Stepper>div>div:nth-child(2)>div {
+            width:100% !important;
+        }
+        @media (max-width: 499px) {
+            .stepper-cntnr {
+                padding-top: 0;
+            }
+            .Stepper>div>div:nth-child(2) {
+                display: none !important;
+            }
+        }
+        @media (max-width: 700px) {
+            .stepper-cntnr {
+                padding-top: 0;
+            }
+            .Stepper>div>div:nth-child(2) {
+                display: none !important;
+            }
+        }

@@ -1,0 +1,67 @@
+.ShowParcelCntnr {
+    margin-top: 10px;
+    width: 97%;
+    border: 1px solid white;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+    border: 1px solid #007752;
+    border-radius: 9px;
+}
+.ParcelCols{
+    /* padding-left: 20%;
+    padding-right: 20%; */
+    margin-top: auto;
+    margin-bottom: auto;
+}
+.OrderShowPrclIcon {
+    /* width: 20% !important; */
+    font-size: 23px;
+    color: white;
+    align-self: center;
+    height: 100% !important;
+}
+.TypeCntnr {
+    width: 5%;
+    height: 100%;
+    background-color: #007752;
+    text-align: center;
+    border-top-right-radius: 9px;
+    border-bottom-right-radius: 9px;
+    padding: 5px;
+}
+.ShowParcelsContent {
+    width: 90%;
+    display: flex;
+}
+@media (max-width: 700px) {
+    .ShowParcelCntnr {
+        width: 100% !important;
+    }
+    .TypeCntnr {
+        width: 10% !important;
+    }
+    .ParcelCols {
+        padding: 0 !important;
+    }
+    .small-show-prcl-col {
+        flex: 0 0 30% !important;
+        max-width: 30% !important;
+        padding: 0 !important;
+        padding: 0 !important;
+    }
+}
+@media (max-width: 499px) {
+    .ShowParcelCntnr {
+        width: 100% !important;
+    }
+    .TypeCntnr {
+        width: 10% !important;
+    }
+    .small-show-prcl-col {
+        flex: 0 0 30% !important;
+        max-width: 30% !important;
+        padding: 0 !important;
+        padding: 0 !important;
+    }
+}

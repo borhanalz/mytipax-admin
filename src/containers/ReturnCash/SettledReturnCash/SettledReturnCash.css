@@ -1,0 +1,31 @@
+.Dates {
+    display: flex;
+    width: 66.5%;
+}
+
+.voice-orders-search {
+    width: 80%;
+}
+
+.calc-amount {
+    background-color: #007752;
+    padding: 20px;
+    color: white;
+    width: 98%;
+    border-radius: 9px;
+}
+
+.returnSearch {
+    width: 98% !important;
+}
+
+@media (max-width: 499px) {
+    .Dates {
+        display: contents !important;
+        width: 100% !important;
+    }
+
+    .voice-orders-search {
+        width: 100%;
+    }
+}

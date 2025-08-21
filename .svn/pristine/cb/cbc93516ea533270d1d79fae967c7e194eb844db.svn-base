@@ -1,0 +1,107 @@
+.MapContainer {
+    width: 100% !important;
+    height: 300px !important;
+}
+.MapInputClose {
+    transition: visibility 0.3s,width 0.3s 0.3s, height 0.3s 0.3s, opacity 0.3s;
+    visibility: hidden;
+}
+.MapInputOpenHide {
+    /* opacity:1;
+    transition: width 0.3s, height 0.3s, opacity 0.3s 0.3s;
+    z-index: 800;
+    position: relative;
+    font-size: 18px;
+    border: none;
+    border-top-left-radius: 9px;
+    border-bottom-left-radius: 9px; */
+    /* position: inherit; */
+    display: none;
+    z-index: 800;
+    height: 40px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    width: 150px;
+}
+.MapInputOpen {
+    /* opacity:1;
+    z-index: 800;
+    position: relative;
+    font-size: 18px;
+    border: none;
+    border-top-left-radius: 9px;
+    border-bottom-left-radius: 9px; */
+    /* transition: width 0.3s, height 0.3s, opacity 0.3s 0.3s; */
+    position: inherit;
+    z-index: 800;
+    height: 40px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    width: 150px;
+}
+.MapIcon {
+    font-size: 20px;
+}
+.MapIconCntnr {
+    z-index: 800;
+    position: relative;
+    font-size: 20px;
+    background-color: white;
+    padding: 4px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.MapResultCntnr {
+    position: relative;
+    z-index: 800;
+    width: 197px;
+    background-color: white;
+    right: 20px;
+}
+.MapSelectBox {
+    width: 200px;
+    font-size: 12px;
+}
+.MapSearch li {
+    background-color: white;
+    color: #007752;
+    display: -webkit-box;
+    padding: 3px;
+    border: 1px solid #007752;
+    border-radius: 3px;
+}
+
+.MapSearch {
+    z-index: 800;
+    color: gray;
+    padding: 4px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    font-size: 40px !important;
+    background-color: white;
+}
+.MapOptionCntnr {
+    position: inherit;
+    z-index: 800;
+    width: 50%;
+}
+.MapOptionList {
+    color: gray;
+    z-index: 800;
+    margin-right: 12%;
+}
+.MapOptions {
+    text-align: right;
+    padding: 3%;
+    background-color: white;
+    border: 1px solid #007752;
+    border-radius: 4px;
+    color: #007752;
+}
+@media (max-width: 499px) {
+    .OptionCntnr {
+        position: inherit;
+        z-index: 800;
+        width: 100%;
+    }
+}

@@ -1,0 +1,54 @@
+
+.VoiceOrder {
+    width: 90%;
+    padding: 10px;
+    border: 3px solid gray;
+    border-radius: 9px;
+    background-color: white;
+    padding-bottom: 5px;
+}
+
+.VoiceConfirmedOrder {
+    width: 90%;
+    padding: 10px;
+    border: 3px solid #007752;
+    border-radius: 9px;
+    background-color: white;
+    padding-bottom: 5px;
+}
+.VoiceBtn {
+    width: 140px;
+    font-size: 14px !important;
+    background-color: white;
+    color: #fe7235;
+    border: none;
+    height: 30px;
+}
+.VoiceFadeOut{
+    opacity:0;
+    height: 0 !important;
+    transition: visibility 0.2s,width 0.2s 0.2s, height 0.2s 0.2s, opacity 0.2s;
+    visibility: hidden;
+}
+.VoiceFadeIn{
+    opacity:1;
+    transition: width 0.5s, height 0.5s, opacity 0.5s 0.5s;
+    width: 100% !important;
+}
+@media (max-width: 499px) {
+    .VoiceOrder {
+        width: 98% !important;
+    }
+    .small-voice-ord-col {
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+    }
+    .VoiceConfirmedOrder {
+        width: 98% !important;
+    }
+    .small-voice-ord-btn {
+        width: 50% !important;
+        max-width: 50% !important;
+        flex: 0 0 50% !important;
+    }
+}

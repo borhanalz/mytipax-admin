@@ -1,0 +1,112 @@
+
+.pagination {
+    margin: 15px auto;
+    display: flex;
+    list-style: none;
+    outline: none;
+    padding-right: 0;
+    background-color: #eaeaea;
+    border-radius: 9px;
+    border: 1px solid #007752;
+}
+
+.pagination > li {
+    height: 35px;
+    display: table;
+}
+.pagination > .active > a{
+    background-color: #e6e6e6 ;
+    border-color: #007752 ;
+    border-radius: 3px;
+    color: #fff;
+}
+.pagination > li > a{
+    padding-right: 15px;
+    outline: none;
+    cursor: pointer;
+    padding-left: 15px;
+    vertical-align: middle;
+    display: table-cell;
+}
+.pagination li.active{
+    background-color: #007752 ;
+    border-color: #007752 ;
+    border-radius: 9px;
+    color: #fff;
+}
+.pagination > .active > a, .pagination > .active > span, .pagination > .active > a:hover, .pagination > .active > span:hover, .pagination > .active > a:focus, .pagination > .active > span:focus{
+    background-color: #007752 ;
+    border-color: #007752;
+    outline: none ;
+}
+.pagination > li > a, .pagination > li > span{
+    color: #007752
+}
+.pagination > li:last-child > a, .pagination > li:last-child > span{
+    border-top-left-radius: 9px !important;
+    border: 1px solid #007752 !important;
+    border-bottom-left-radius: 9px;
+}
+.pagination > li:first-child > a, .pagination > li:first-child > span{
+    border-top-right-radius: 9px !important;
+    border: 1px solid #007752 !important;
+    border-bottom-right-radius: 9px;
+}
+.AccountModal {
+    width: 600px;
+    padding: 30px;
+}
+.TransactionModal {
+    width: 1000px;
+    padding: 10px;
+}
+.AccountSelectBox {
+}
+.AccountSelectBox>div {
+    min-height: 35px;
+}
+.AccountInvalidSelect {
+    border: 1px solid red;
+}
+.AccountSearch {
+    width: 80%;
+    border: 1px solid gray;
+    border-radius: 9px;
+    padding: 30px;
+}
+@media (max-width: 700px) {
+    .AccountModal {
+        width: 400px !important;
+        padding: 5px;
+    }
+    .TransactionModal {
+        width: 400px !important;
+        padding: 5px;
+    }
+    .small-acc-srch {
+        margin-top: 25px;
+    }
+}
+@media (max-width: 499px) {
+    .AccountModal {
+        width: 400px !important;
+        padding: 5px;
+    }
+    .TransactionModal {
+        width: 400px !important;
+        padding: 5px;
+    }
+    .small-acc-srch {
+        margin-top: 25px;
+    }
+}
+@media (max-width: 400px) {
+    .AccountModal {
+        width: 350px !important;
+        padding: 5px;
+    }
+    .TransactionModal {
+        width: 350px !important;
+        padding: 5px;
+    }
+}

@@ -1,0 +1,50 @@
+.LayoutContainer {
+    min-height: 100vh;
+    direction: rtl;
+    padding-top: 20px;
+    height: 100%;
+    display: flex;
+    margin-top: 80px;
+    /* background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover; */
+}
+
+.LayoutContent {
+    z-index: 0;
+    justify-content: center;
+    padding-bottom: 50px;
+    height: 100%;
+    overflow: hidden;
+}
+
+.LayoutMain {
+    transition: margin-left .5s;
+    padding: 16px;
+    padding-right: 0;
+    margin-right: 240px;
+    /* height: 100%; */
+    width: 100%;
+    overflow: hidden;
+}
+
+.LayoutMainWhithoutMenu {
+    transition: margin-left .5s;
+    padding: 16px;
+    margin-right: 60px;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+@media (max-width: 700px) {
+    .LayoutMain {
+        margin-right: 0 !important;
+    }
+}
+
+@media (max-width: 499px) {
+    .LayoutMain {
+        margin-right: 0 !important;
+    }
+}

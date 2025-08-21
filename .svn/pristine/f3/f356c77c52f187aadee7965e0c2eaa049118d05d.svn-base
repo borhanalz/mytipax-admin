@@ -1,0 +1,34 @@
+.active-discount {
+    width: 90%;
+    padding: 15px;
+    border: 1px solid gray;
+    border-radius: 9px;
+    background-color: white;
+}
+
+.deactive-discount {
+    width: 90%;
+    padding: 15px;
+    border: 1px solid gray;
+    border-radius: 9px;
+    background-color: #f9f9fd;
+}
+
+.prcl-tp-head {
+    width: 100%;
+    padding: 15px;
+    background-color: #007752;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.prcl-tp-cntnt {
+    width: 90%;
+    padding: 15px;
+    background-color: #e7e7e7;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+}

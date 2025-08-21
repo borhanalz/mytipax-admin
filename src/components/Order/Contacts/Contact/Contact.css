@@ -1,0 +1,20 @@
+
+.OrderContactContainer {
+    width: 150px;
+    height: 35px;
+    background-color: #007752;
+    color: white;
+    text-align: center;
+    box-shadow: 2px 2px 6px grey;
+    cursor: pointer;
+    font-weight: bold;
+    display: table;
+    border-radius: 9px;
+}
+.OrderContactContent {
+    display: table-cell;
+    vertical-align: middle;
+}
+.OrderContact {
+    padding: 5px;
+}

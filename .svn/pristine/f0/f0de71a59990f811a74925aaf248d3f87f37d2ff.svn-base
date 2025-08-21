@@ -1,0 +1,39 @@
+.OptionsCntnr{
+    padding-left: 5%;
+    padding-right: 5%;
+}
+.OrderOptions{
+    display: flex;
+    justify-content: center;
+}
+.OrderOption {
+    width: 35%;
+}
+.SingleOption {
+    width: 75%;
+}
+
+@media (max-width: 700px) {
+    .OrderOptions{
+        display: block;
+        justify-content: center;
+    }
+    .OrderOption {
+        width: 100% !important;
+    }
+    .SingleOption {
+        width: 100% !important;
+    }
+}
+@media (max-width: 499px) {
+.OrderOptions{
+    display: block;
+    justify-content: center;
+}
+.OrderOption {
+    width: 100% !important;
+}
+.SingleOption {
+    width: 100% !important;
+}
+}

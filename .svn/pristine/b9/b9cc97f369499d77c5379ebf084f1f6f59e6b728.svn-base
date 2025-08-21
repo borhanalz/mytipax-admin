@@ -1,0 +1,33 @@
+
+.AlertFadeOut{
+    transition: all .5s ease-out;
+    transform-origin: left bottom;
+    transform: scaleY(0);
+    height: 0;
+}
+.AlertFadeIn{
+    transition: all .5s ease-out;
+    transform-origin: left bottom;
+    transform: scaleY(1);
+}
+.Message1 :first-child {
+    width: 70% !important;
+}
+.Message1 :nth-child(2) {
+    width: 30% !important;
+}
+.Action {
+    width: 100% !important;
+}
+.AlertIcon {
+    width: 10%;
+}
+.MuiSnackbarContent-root {
+    font-family: 'iranyekan' !important;
+}
+.MuiIconButton-root {
+    display: none !important;
+}
+.makeStyles-icon-6 {
+    margin-left: 10px;
+}

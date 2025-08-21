@@ -1,0 +1,109 @@
+.Map {
+    width: 100% !important;
+    height: 170px !important;
+    pointer-events: none;
+    opacity: 0.4;
+}
+.SenderMapCntnr {
+    border: 1px solid #007752;
+    width: 48%;
+}
+.SenderBtn {
+    color: #007752;
+    border: 1px solid #007752;
+    width: 12%;
+}
+.SenderBtn:hover {
+    background-color: #007752;
+    color: white;
+    width: 13%;
+}
+.OptionCols {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+.OptionContainer {
+    margin-top: 20px;
+    width: 50%;
+    height: 70px;
+    border: 1px solid white;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+}
+.OrderSenderIcon {
+    font-size: 30px;
+    color: #007752;
+}
+.SelectCntnr {
+    width: 100%;
+}
+.SenderSelectBox {
+    width: 50%;
+    z-index: 1000;
+    margin-right: 30%;
+    margin-left: 30%;
+}
+.SelectBox>div {
+    min-height: 35px;
+}
+.OrdSenderParcelCntnr {
+    width: 100%;
+}
+.OptionCntnr {
+    width: 100%;
+}
+.ContainerClass {
+    padding: 1%;
+}
+.Inputs {
+    padding: 60px 60px 60px 60px;
+    background-color: white;
+    border: 1px solid #007752;
+    width: 100%;
+    border-bottom-left-radius: 9px;
+    border-bottom-right-radius: 9px;
+    margin-top: -20px;
+}
+.SenderForm {
+    width: 48%;
+}
+.AddressClass {
+    pointer-events: none;
+    opacity: 0.6;
+}
+.OrdSenderBtnCntnr {
+    width: 100%;
+    display: flex;
+    padding-right: 30px;
+    padding-left: 30px;
+}
+.OrdSenderBtn {
+    width: 100% !important;
+}
+@media (max-width: 700px) {
+    .SenderForm {
+        width: 90% !important;
+    }
+    .SenderMapCntnr {
+        width: 90% !important;
+    }
+    .Inputs {
+        padding: 10px!important;
+        padding-top: 20px!important;
+        padding-bottom: 20px!important;
+    }
+}
+@media (max-width: 499px) {
+    .SenderForm {
+        width: 98% !important;
+    }
+    .SenderMapCntnr {
+        width: 98% !important;
+    }
+    .Inputs {
+        padding: 10px!important;
+        padding-top: 20px!important;
+        padding-bottom: 20px!important;
+    }
+}

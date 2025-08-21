@@ -1,0 +1,55 @@
+
+.UserIcon {
+	font-size: 30px;
+	color: gray;
+}
+.UserMenu{
+	background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+.UserContent {
+	width: 200px;
+	padding: 10px;
+	color: gray;
+	font-size: 12px;
+	cursor: pointer;
+	padding-right: 25px;
+}
+.UserHeaderText {
+	width: 200px;
+	padding: 10px;
+	color: #007752;
+	font-size: 14px;
+	cursor: pointer;
+}
+.UserHeader {
+	padding-right: 20px;
+}
+.UserCreditText {
+	color: #007752;
+	font-size: 14px;
+}
+.UserFooterText {
+	color: gray;
+	font-size: 14px;
+	cursor: pointer;
+}
+.UserModal {
+	min-width: 400px;
+	text-align: center;
+	padding: 20px;
+}
+.UserInput {
+	width: 200px;
+    height: 45px;
+    border: 1px solid gray;
+	border-radius: 5px;
+	padding-right: 5px ;
+}
+
+@media (max-width: 499px) {
+.UserMenu{
+	display: none;
+}
+}

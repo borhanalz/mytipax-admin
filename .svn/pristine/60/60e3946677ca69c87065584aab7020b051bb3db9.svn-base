@@ -1,0 +1,185 @@
+.sidebar {
+    height: 100%;
+    width: 60px;
+    position: fixed;
+    z-index: 99;
+    top: 0;
+    right: 0;
+    background-color: #2d3834;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 20px;
+    opacity: 1;
+}
+
+.sidebar:hover {
+    opacity: 1;
+}
+
+.sidebar a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+}
+
+.open {
+    width: 220px;
+}
+
+.mainOpen {
+    margin-right: 250px;
+}
+
+.colse {
+    width: 0;
+}
+
+.mainColse {
+    margin-right: 0;
+}
+
+.sidebar a:hover {
+    color: white;
+}
+
+.sidebar .closebtn {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+}
+
+.openbtn {
+    font-size: 20px;
+    cursor: pointer;
+    color: white;
+    padding-top: 10px;
+    border: none;
+    text-align: left;
+}
+
+/* .openbtn:hover {
+      background-color: #444;
+} */
+
+.main {
+    transition: margin-left .5s;
+    padding: 16px;
+}
+
+.textOpen {
+    opacity: 1;
+    transition: opacity 3s ease-out;
+    color: white;
+    margin-top: 25px;
+    font-size: 12px;
+    width: 75%;
+}
+
+.textOpen-with-sub {
+    opacity: 1;
+    transition: opacity 3s ease-out;
+    color: white;
+    margin-top: 25px;
+    font-size: 12px;
+    width: 55%;
+}
+
+.textClose {
+    width: 0;
+    opacity: 0;
+}
+
+.listItems-sub {
+    height: 70px;
+    cursor: pointer;
+    padding-right: 25px;
+}
+
+.selectedListItems-sub {
+    height: 70px;
+    cursor: pointer;
+    background-color: #949090;
+    padding-right: 15px;
+}
+
+.menu-arrow-icon-cntnr {
+    left: 0;
+    display: table-cell;
+    vertical-align: middle;
+    font-size: 40px;
+    width: 20%;
+}
+
+.menu-arrow-icon {
+    font-size: 50px;
+    color: white;
+    margin-right: -8px;
+}
+
+.iconCntnr {
+    width: 25% !important;
+    padding: 20px;
+    padding-right: 27px;
+}
+
+.icon {
+    font-size: 26px !important;
+    color: white;
+}
+
+.fadeOutMenu {
+    opacity: 0;
+    height: 0 !important;
+    transition: visibility 0.5s, width 0.5s 0.5s, height 0.5s 0.5s, opacity 0.5s;
+    visibility: hidden;
+    display: none;
+}
+
+.fadeInMenu {
+    opacity: 1;
+    transition: width 0.5s, height 0.5s, opacity 0.5s 0.5s;
+    width: 100% !important;
+}
+
+.listItems {
+    height: 60px;
+    cursor: pointer;
+}
+
+.selectedListItems {
+    height: 80px;
+    cursor: pointer;
+    background-color: #949090;
+}
+
+
+/* On smaller screens, where height is less than 450px, change the style of the sidenav (less padding and a smaller font size) */
+@media screen and (max-height: 450px) {
+    iconsidebar {
+        padding-top: 15px;
+    }
+
+    .sidebar a {
+        font-size: 18px;
+    }
+}
+
+
+.SmallOnly {
+    display: none;
+}
+
+@media (max-width:700px) {
+    .DesktopOnly {
+        display: none;
+    }
+
+    .SmallOnly {
+        display: block !important;
+    }
+}

@@ -1,0 +1,15 @@
+.active-discount {
+    width: 90%;
+    padding: 15px;
+    border: 1px solid gray;
+    border-radius: 9px;
+    background-color: white;
+}
+
+.deactive-discount {
+    width: 90%;
+    padding: 15px;
+    border: 1px solid gray;
+    border-radius: 9px;
+    background-color: #f9f9fd;
+}

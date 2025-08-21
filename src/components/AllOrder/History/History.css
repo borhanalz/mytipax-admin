@@ -1,0 +1,14 @@
+.History{
+    width: 90%;
+    padding: 15px;
+    border: 1px solid gray;
+    border-radius: 9px;
+    margin-top: 10px;
+}
+@media (max-width: 499px) {
+.small-ord-history {
+    flex: 0 0 25% !important;
+    max-width: 25%;
+    width: 25%;
+}
+}

@@ -1,0 +1,63 @@
+.DeactiveTitle {
+    width: 80%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 9px;
+    cursor: pointer;
+    background-color: #f9f9fd;
+}
+.Title {
+    width: 80%;
+    padding: 10px;
+    border: 1px solid #007752;
+    border-radius: 9px;
+    cursor: pointer;
+    color: #007752;
+    background-color: white;
+    font-size: 12px !important;
+}
+.TitleBtn {
+    width: 100% !important;
+    height: 30px !important;
+    border: none;
+}
+@media (max-width: 700px) {
+    .Title {
+        width: 98% !important;
+    }
+    .DeactiveTitle {
+        width: 98% !important;
+    }
+    .small-faq-col {
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+        width: 50% !important;
+        margin: 0 !important;
+    }
+    .small-faq-title {
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
+        width: 100% !important;
+        margin: 0 !important;
+    }
+}
+@media (max-width: 499px) {
+    .Title {
+        width: 98% !important;
+    }
+    .DeactiveTitle {
+        width: 98% !important;
+    }
+    .small-faq-col {
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+        width: 50% !important;
+        margin: 0 !important;
+    }
+    .small-faq-title {
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
+        width: 100% !important;
+        margin: 0 !important;
+    }
+}

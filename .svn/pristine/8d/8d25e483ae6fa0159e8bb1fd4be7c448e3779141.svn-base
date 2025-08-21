@@ -1,0 +1,28 @@
+.Transaction {
+    width: 90%;
+    padding: 20px;
+    padding-right: 30px;
+    padding-left: 30px;
+    border: 1px solid gray;
+    border-radius: 9px;
+}
+@media (max-width: 700px) {
+.small-trns-col {
+    flex: 0 0 50% !important;
+    max-width: 50% !important;
+}
+.small-trns-title {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+}
+}
+@media (max-width: 499px) {
+.small-trns-col {
+    flex: 0 0 50% !important;
+    max-width: 50% !important;
+}
+.small-trns-title {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+}
+}

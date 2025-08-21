@@ -1,0 +1,511 @@
+.OptionSummaryCntnr {
+    width: 70%;
+}
+.OrderOptionCntnr {
+    width: 100%;
+    padding: 20px;
+    background-color: white;
+    border-bottom-right-radius: 9px;
+    border-bottom-left-radius: 9px;
+    margin-top: -20px;
+}
+.OptionForm {
+    width: 70%;
+}
+.pickup-opt-form {
+    width: 70%;
+    border: 1px solid white;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+    border: 1px solid #007752;
+    border-radius: 9px;
+    padding: 0px;
+    padding-bottom: 10px;
+}
+.pickup-img {
+    width: 80px;
+}
+.pickup-opt-head {
+    background-color: #007752;
+    color: white;
+    border-top-right-radius: 9px;
+    border-top-left-radius: 9px;
+    padding: 5px;
+    padding-right: 25px;
+}
+.SenderReceiverCntnr {
+    margin-top: 10px;
+    width: 97%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 9px;
+    display: flex;
+}
+.FactorCntnr {
+    margin-top: 20px;
+    width: 80%;
+    padding-bottom: 40px;
+    border: 1px solid white;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+}
+.OrdOptBtnCntnr {
+    width: 84%;
+    display: flex;
+}
+.PayBtnCntnr {
+    width: 80%;
+    display: flex;
+}
+.OrderOptionModal {
+    width: 400px;
+}
+.factor-line {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+.OrdOptTextBtn {
+    cursor: pointer;
+    color: #f6861f;
+    font-weight: bold;
+    font-size: 14px;
+}
+.OtherService {
+    width: 40%;
+    padding: 30px;
+    background-color: white;
+    text-align: right;
+    display: table;
+    border: 1px solid #007752;
+    border-radius: 9px;
+}
+.OtherServiceText {
+    display: table-cell;
+    vertical-align: middle;
+}
+
+input[type=radio],
+input[type=checkbox]{
+    /* Hide original inputs */
+    height:20px;
+    width:20px;
+}
+.container {
+    display: block;
+    position: relative;
+    padding-left: 35px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+/* Hide the browser's default radio button */
+.container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+/* Create a custom radio button */
+.checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 20px;
+    width: 20px;
+    background-color: #eee;
+    border-radius: 50%;
+}
+
+/* On mouse-over, add a grey background color */
+.container:hover input ~ .checkmark {
+    background-color: #ec7505;
+}
+
+/* When the radio button is checked, add a blue background */
+.container input:checked ~ .checkmark {
+    background-color: #ec7505;
+}
+
+/* Create the indicator (the dot/circle - hidden when not checked) */
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+/* Show the indicator (dot/circle) when checked */
+.container input:checked ~ .checkmark:after {
+    display: block;
+}
+
+/* Style the indicator (dot/circle) */
+.container .checkmark:after {
+    top: 6px;
+    left: 6px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: white;
+}
+.InputRadioCntnt {
+    width: 100%;
+    text-align: center;
+    padding-left: 14%;
+}
+.PayType {
+    width: 80%;
+    display: flex;
+    padding: 2%;
+    border: 1px solid #007752;
+    border-radius: 9px;
+}
+.fadeOut{
+    opacity:0;
+    height: 0 !important;
+    transition: visibility 0.5s,width 0.5s 0.5s, height 0.5s 0.5s, opacity 0.5s;
+    visibility: hidden;
+}
+.fadeIn{
+    opacity:1;
+    transition: width 0.5s, height 0.5s, opacity 0.5s 0.5s;
+    width: 100% !important;
+}
+.PayForm {
+    width: 100%;
+    background-color: white;
+    padding: 1%;
+    border-bottom-left-radius: 9px;
+    border-bottom-right-radius: 9px;
+    margin-top: -20px;
+}
+.OrderOptionConfirmed {
+    width: 40%;
+    padding: 30px;
+    border-radius: 9px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+.HomeBtn {
+    color: #007752;
+    font-size: 14px;
+    border: 1px solid #007752;
+}
+.RaiseCntnr {
+    width: 80%;
+    padding: 2%;
+    border: 1px solid #007752;
+    border-radius: 9px;
+}
+.RaiseCredit {
+    width: 70%;
+    cursor: pointer;
+    color: #007752;
+    padding: 5%;
+    text-align: center;
+    border: 1px solid #007752;
+    border-radius: 9px;
+    height: 35px;
+    display: table-cell;
+    vertical-align: middle;
+}
+.OrgDestHeader{
+    width: 10%;
+    height: 100%;
+    background-color: #007752;
+    color: white;
+    text-align: center;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+.PaymentHeader{
+    width: 50%;
+    height: 70px;
+    background-color: #007752;
+    margin-top: 30px;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 25px;
+    font-size: 14px;
+}
+.OrgDestContent {
+    width: 90%;
+    display: flex;
+    align-self: center;
+}
+.OrderOptionOrgDest {
+    border: 1px solid #007752;
+    border-radius: 9px;
+    background-color: white;
+    padding: 10px;
+    min-height: 110px;
+}
+.RaiseBtnText {
+    display: table;
+    height: 35px;
+    width: 100%;
+}
+/* .OptionOrdIcon {
+    width: 30% !important;
+    font-size: 23px;
+    color: white;
+    margin: 16%;
+    height: 50% !important;
+} */
+.PayFormCntnr {
+    width: 80%;
+}
+.SuccessIcon {
+    color: #007752;
+    font-size: 80px !important;
+}
+.SuccessResultCntnr {
+    width: 80%;
+    display: flex;
+    border: 1px solid #007752;
+    padding: 0;
+    border-radius: 9px;
+    padding-top: 0;
+    z-index: 1;
+    background-color: white;
+}
+.SummaryIcon {
+    color: #007752;
+    font-size: 22px;
+}
+.OrderComment {
+    width: 80%;
+    border: 1px solid gray;
+    border-radius: 9px;
+    min-height: 70px;
+}
+.ErrorModal {
+    min-width: 400px;
+    padding: 20px;
+    color: red;
+}
+.WarningIcon {
+    color: #007752;
+    font-size: 50px !important;
+}
+.PickupsCntnr {
+    width: 80%;
+    display: flex;
+}
+.RaiseCol {
+    display: table;
+    width: 100%;
+    height: 100%;
+}
+.RaiseText {
+    display: table-cell;
+    height: 100%;
+    vertical-align: middle;
+}
+.SuccessUp {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+.SuccessDownCntnr {
+    width: 80%;
+    padding: 1%;
+    background-color: #007752;
+    border-bottom-left-radius: 9px;
+    border-bottom-right-radius: 9px;
+    margin-top: -10px;
+    position: relative;
+    z-index: 0;
+}
+.SuccessDown {
+    display: flex;
+    padding: 4%;
+    font-size: 18px;
+    color: white;
+}
+.PaymentIcon {
+    color: #ec7505;
+    font-size: 30px;
+}
+.Disable {
+    pointer-events: none;
+    opacity: 0.7;
+}
+.Balance {
+    color: #007752;
+}
+.LessBalance {
+    color: red;
+}
+.Amount {
+    color: #ec7505;
+}
+.Small {
+    display: none;
+}
+.summary-head {
+    background-color: #007752;
+    color: white;
+    border-radius: 9px;
+    padding: 5px;
+    padding-right: 25px;
+    width: 70%;
+}
+.summary-arrowUp {
+    width: 0; 
+    height: 0; 
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 10px solid white;
+    cursor: pointer;
+}
+.summary-arrowDown {
+    width: 0; 
+    height: 0; 
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 10px solid white;
+    cursor: pointer;
+}
+@media (max-width: 700px) {
+    .OptionSummaryCntnr {
+        width: 90% !important;
+    }
+    .SenderReceiverCntnr {
+        width: 100%;
+    }
+    .OptionForm {
+        width: 90%;
+    }
+    .OrdOptBtnCntnr {
+        width: 100% !important;
+    }
+    .FactorCntnr {
+        width: 100% !important;
+    }
+    .OrderOptionModal {
+        width: 500px !important;
+    }
+    .PayFormCntnr {
+        width: 90% !important;
+    }
+    .PaymentIcon {
+        display: none !important;
+    }
+    .small-max-width {
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+    }
+    .small-raise-cols {
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        text-align: center !important;
+    }
+    .RaiseCredit{
+        width: 100% !important;
+    }
+    .OrderOptionConfirmed {
+        width: 100% !important;
+    }
+    .SuccessResultCntnr {
+        width: 100% !important;
+    }
+    .SuccessDownCntnr {
+        width: 100% !important;
+    }
+    .ErrorModal {
+        width: 600px !important;
+    }
+    .small-pay-btn {
+        width: 100% !important;
+    }
+    .DesktopOnly {
+        display: none !important;
+    }
+    .Small {
+        display: block !important;
+    }
+    .raise-text-small {
+        flex: 0 0 60% !important;
+        width: 60% !important;
+        max-width: 60% !important;
+    }
+    .raise-btn-small {
+        flex: 0 0 40% !important;
+        width: 40% !important;
+        max-width: 40% !important;
+    }
+    .summary-head {
+        width: 90%;
+    }
+    .pickup-opt-form {
+        width: 90%;
+    }
+}
+@media (max-width: 499px) {
+    .OptionSummaryCntnr {
+        width: 90% !important;
+    }
+    .SenderReceiverCntnr {
+        width: 100%;
+    }
+    .OptionForm {
+        width: 90%;
+    }
+    .OrdOptBtnCntnr {
+        width: 100% !important;
+    }
+    .FactorCntnr {
+        width: 100% !important;
+    }
+    .OrderOptionModal {
+        width: 100% !important;
+    }
+    .PayFormCntnr {
+        width: 90% !important;
+    }
+    .PaymentIcon {
+        display: none !important;
+    }
+    .small-max-width {
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+    }
+    .small-raise-cols {
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        text-align: center !important;
+    }
+    .RaiseCredit{
+        width: 100% !important;
+    }
+    .OrderOptionConfirmed {
+        width: 100% !important;
+    }
+    .SuccessResultCntnr {
+        width: 100% !important;
+    }
+    .SuccessDownCntnr {
+        width: 100% !important;
+    }
+    .ErrorModal {
+        width: 400px !important;
+    }
+    .OtherService {
+        width: 100%;
+    }
+    .DesktopOnly {
+        display: none !important;
+    }
+    .Small {
+        display: block !important;
+    }
+}

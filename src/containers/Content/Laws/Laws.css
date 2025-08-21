@@ -1,0 +1,28 @@
+.LawCntnr {
+    font-family:'iranyekan' !important;
+    font-size: 12px !important;
+}
+.LawModal {
+    width: 800px;
+    height: max-content;
+}
+.Textarea {
+    width: 95%;
+    height: 600px !important;
+}
+
+@media (max-width: 700px) {
+    .LawModal {
+        width: 600px;
+    }
+}
+@media (max-width: 499px) {
+    .LawModal {
+        width: 400px;
+    }
+}
+@media (max-width: 400px) {
+    .LawModal {
+        width: 350px;
+    }
+}

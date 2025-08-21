@@ -1,0 +1,58 @@
+.GeoNameModal {
+    width: 900px;
+}
+.GeoNameModalState {
+    width: 400px;
+    overflow: hidden;
+}
+.GeoNameSearch {
+    width: 80%;
+    padding: 15px;
+    border: 1px solid gray;
+    border-radius: 9px;
+}
+.GeoNameGeneralBtn {
+    width: 90%;
+    text-align: left;
+}
+.GeoNameIcon {
+    width: 40px !important;
+    font-size: 30px !important;
+    border: 3px solid #fe7235;
+    height: 40px !important;
+    border-radius: 50%;
+    color: #fe7235;
+    cursor: pointer;
+}
+.Add {
+    width: 50px;
+    float: left;
+    color: #fe7235 !important;
+}
+.GeoNameSelectBox>div {
+    min-height: 35px;
+}
+@media (max-width: 700px) {
+    .GeoNameModal {
+        width: 400px !important;
+    }
+    .small-geo-srch {
+        margin-top: 25px;
+    }
+}
+@media (max-width: 499px) {
+    .GeoNameModal {
+        width: 400px !important;
+    }
+    .small-geo-srch {
+        margin-top: 25px;
+    }
+}
+@media (max-width: 400px) {
+    .GeoNameModal {
+        width: 350px !important;
+    }
+    .small-geo-srch {
+        margin-top: 25px;
+    }
+}

@@ -1,0 +1,27 @@
+.fadeIn{
+    opacity:1;
+    transition: width 0.5s, height 0.5s, opacity 0.5s 0.5s;
+}
+.OrderParcelsContainer { 
+    width: 50%;
+    border: 1px solid #a9a6a6;
+    border-radius: 9px;
+    padding: 1%;
+    background-color: white;
+}
+.OrderParcelsHeader {
+    width: 80%;
+    background-color: #007752;
+    border: 1px solid gray;
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+    display: flex;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: white;
+}
+.OrderParcelsHeaderText {
+    font-size: 14px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}

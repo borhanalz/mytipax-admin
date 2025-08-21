@@ -1,0 +1,98 @@
+
+.FinalOrdrsSearch {
+    width: 81%;
+    margin-right: auto;
+    margin-left: auto;
+    border: 1px solid gray;
+    border-radius: 9px;
+    padding: 30px;
+    padding-top: 5px;
+}
+.FinalOrdrsBtn {
+    width: 100% !important;
+}
+.FinalOrdrsDates {
+    display: flex;
+    width: 50%;
+}
+.FinalOrdrsCities {
+    display: flex;
+    width: 100%;
+}
+.FinalOrdrsSelectBox>div {
+    min-height: 35px;
+}
+.FinalOrdrsInvalidSelectBox {
+    z-index: 100;
+    border: 1px solid red;
+}
+.FinalOrdrsInvalidSelectBox>div {
+    min-height: 35px;
+}
+.FinalOrdrsModal {
+    width: 100%;
+    height: 300px;
+    overflow-x: hidden;
+}
+.FinalOrdrsCancelModal {
+    width: 400px;
+}
+.FinalOrdrsExport {
+    border: 1px solid #007752;
+    padding: 5px;
+    width: 100px;
+    border-radius: 9px;
+    background-color: #007752;
+    color: white;
+}
+.show-row {
+    width: 90%;
+}
+@media (max-width: 700px) {
+    .small-final-orders-dates {
+        flex: 0 0 100%;
+        max-width: 100%;
+        width: 100%;
+    }
+    .small-final-orders-btns {
+        flex: 0 0 100%;
+        max-width: 100%;
+        width: 100%;
+    }
+    .small-selectbox-cntnr {
+        flex: 0 0 50%;
+        max-width: 50%;
+        width: 50%;
+    }
+    .FinalOrdrsCities {
+        display: contents !important;
+    }
+    .FinalOrdrsDates {
+        display: contents !important;
+        width: 100% !important;
+    }
+}
+@media (max-width: 499px) {
+    .small-final-orders-dates {
+        flex: 0 0 100%;
+        max-width: 100%;
+        width: 100%;
+    }
+    .small-final-orders-btns {
+        flex: 0 0 100%;
+        max-width: 100%;
+        width: 100%;
+    }
+    .small-selectbox-cntnr {
+        flex: 0 0 100%;
+        max-width: 100%;
+        width: 100%;
+    }
+    .FinalOrdrsCities {
+        display: contents !important;
+    }
+    .FinalOrdrsDates {
+        display: contents !important;
+        width: 100% !important;
+    }
+}

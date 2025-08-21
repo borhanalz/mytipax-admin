@@ -1,0 +1,13 @@
+.tbl {
+    width: 92%;
+}
+
+.tbl th {
+    border: 1px solid gray;
+    text-align: center;
+}
+
+.tbl td {
+    border: 1px solid gray;
+    text-align: center;
+}

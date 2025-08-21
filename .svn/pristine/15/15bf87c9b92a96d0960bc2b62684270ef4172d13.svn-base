@@ -1,0 +1,4 @@
+.MuiTab-wrapper {
+    font-family: iranyekan !important;
+    font-size: 10px !important;
+}

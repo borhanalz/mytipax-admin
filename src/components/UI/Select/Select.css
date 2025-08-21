@@ -1,0 +1,115 @@
+.floatLabel1 {
+    font-size: 0.7rem !important;
+    display: flex;
+    flex-direction: column;
+    /* min-width: 350px; */
+    position: relative;
+}
+
+.floatLabel1 select {
+    height: 45px;
+    padding: 0px 30px 0 50px;
+    outline: 0;
+    border: 1px solid #bbbcc3;
+    border-radius: 4px;
+    background: #fff;
+    width: 100%;
+}
+
+.floatLabel1 label {
+    padding: 0;
+    color: #696868;
+    pointer-events: none;
+    position: absolute;
+    -webkit-transform: translate(0, 26px) scale(1);
+    -ms-transform: translate(0, 26px) scale(1);
+    transform: translate(0, 26px) scale(1);
+    -webkit-transform-origin: top right;
+    -ms-transform-origin: top right;
+    transform-origin: top right;
+    -webkit-transition: all 0.2s ease-out;
+    -o-transition: all 0.2s ease-out;
+    transition: all 0.2s ease-out;
+    top: -16px;
+    background-color: white;
+    right: 32px;
+    /*z-index: 9999;*/
+}
+
+.floatLabel1:focus-within label {
+    transform: translate(0, 6px) scale(0.75);
+    color: gray;
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+}
+
+.floatLabelWhenValue1 {
+    transform: translate(0, 6px) scale(0.75) !important;
+    color: gray;
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+}
+
+.label1 {}
+
+.description-cntnr {
+    position: absolute;
+    width: 37px;
+    height: 37px;
+    top: 0;
+    left: 53px;
+}
+
+.question-cntnr {
+    display: table;
+    text-align: center;
+    padding: 5px;
+    cursor: pointer;
+    height: 100%;
+    width: 100%;
+}
+
+.question-icon {
+    display: table-cell;
+    vertical-align: middle;
+    color: #01619e;
+    border: 1px solid #01619e;
+    border-radius: 1000px;
+}
+
+.tooltip-cntnr {
+    max-width: 300px !important;
+}
+
+.tooltip-modal {
+    max-width: 600px;
+}
+
+.main-select-box>span {
+    height: 45px;
+    background-color: white !important;
+    z-index: 9999999 !important;
+}
+
+.ui.dropdown.menu {
+    z-index: 9999999 !important;
+    position: relative !important;
+}
+
+.invalid-select {
+    border: 1px solid red;
+    border-radius: 5px;
+}
+
+@media (max-width: 700px) {
+    .floatLabel1 label {
+        font-size: 11px;
+        right: 5px;
+    }
+
+    .select-container {
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+        width: 100% !important;
+    }
+}

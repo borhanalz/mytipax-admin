@@ -1,0 +1,36 @@
+import React, { useEffect, useState } from 'react'
+import './OnlinePaymentResult.css'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faCheckCircle } from '@fortawesome/free-solid-svg-icons'
+import LinearProgress from '../../UI/LinearProgress/LinearProgress'
+
+const RaiseCreditSuccess = (props) => {
+
+    useEffect(() => {
+        setTimeout(function () {
+            window.close()
+        }, 5000)
+    }, []);
+
+    return (
+        <div className="row justify-content-center mt-5">
+            <div className="row justify-content-center w-100">
+                <div className="Progress linearSuccess">
+                    <LinearProgress />
+                </div>
+            </div>
+            <div className="SuccessResult">
+                <div className="row justify-content-center w-100">
+                    <div className="col-4">
+                        <FontAwesomeIcon className="OnlinePayResIcon" icon={faCheckCircle} />
+                    </div>
+                    <div className="col-8">
+                        افزایش اعتبار با موفقیت انجام شد
+       </div>
+                </div>
+            </div>
+        </div>
+    )
+}
+
+export default RaiseCreditSuccess

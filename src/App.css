@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #f7fafd;
+    font-family:'IRYEKANlight' !important;
+    font-weight: normal;
+    line-height: 1.5;
+    color: #363232;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale; 
+    direction: rtl;
+    height: 100vh;
+    height: 100%;
+    text-align: right !important;
+    overflow-x: hidden;
+    font-size: 12px !important;
+    overflow-y: auto;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+body.ReactModal__Body--open {
+    overflow: hidden;
+}
+.disable-div {
+    pointer-events: none;
+    opacity: 0.5;
+}
+@font-face {
+    font-family: iranyekan;
+    font-style: normal;
+    font-weight: bold;
+    src: url('./assets/fonts/eot/IRANYekanWebBold.eot');
+    src: url('./assets/fonts/eot/IRANYekanWebBold.eot?#iefix') format('embedded-opentype'),  /* IE6-8 */
+        url('./assets/fonts/woff/IRANYekanWebBold.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+        url('./assets/fonts/woff2/IRANYekanWebBold.woff2') format('woff2'),  /* FF39+,Chrome36+, Opera24+*/
+        url('./assets/fonts/ttf/IRANYekanWebBold.ttf') format('truetype');
+}
+
+@font-face{
+    font-family:IRYEKANlight;
+    src:url("./assets/fonts/eot/IRYEKAN3.eot");
+    src:url("./assets/fonts/eot/IRYEKAN3.eot?#iefix") format("embedded-opentype"),
+        url(./assets/fonts/woff/IRYEKAN3.woff2) format("woff2"),
+        url(./assets/fonts/woff/IRYEKAN3.woff) format("woff"),
+        url(./assets/fonts/ttf/IRYEKAN3.ttf) format("truetype"),
+        url(./assets/fonts/svg/IRYEKAN3.svg#IRYEKAN3) format("svg");
+    font-weight:400;
+    font-style:normal;
+}

@@ -1,0 +1,17 @@
+
+.Map {
+    z-index: 10000;
+}
+.ModalIcon {
+    cursor: pointer;
+}
+.modal-close {
+    text-align: left;
+}
+/* 
+@media (min-width: 600px) {
+    .Modal {
+        width: 500px;
+        left: calc(50% - 250px);
+    }
+} */

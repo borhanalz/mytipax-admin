@@ -1,0 +1,172 @@
+.Input {
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+.InqFormParcelCntnr {
+    border: 1px solid #e7edf7;
+    padding: 20px;
+    width: 100%;
+}
+.InquiryForm {
+    width: 90%;
+    background-color: white;
+    border-bottom-right-radius: 9px;
+    border-bottom-left-radius: 9px;
+    border: 1px solid #007752;
+    padding-bottom: 1%;
+    padding-right: 5%;
+    padding-left: 5%;
+}
+.InquiryCities {
+    width: 90%;
+    background-color: white;
+    border-top-right-radius: 9px;
+    border-top-left-radius: 9px;
+    border: 1px solid #007752;
+    border-bottom-color: rgb(0, 119, 82);
+    border-bottom-style: solid;
+    border-bottom-width: 1px;
+    border-bottom: none;
+}
+.InqOrgDest {
+    width: 100%;
+}
+.SelectBox {
+    direction: rtl;
+}
+.SelectBox>div {
+    min-height: 45px;
+}
+.InvalidSelectBox {
+    direction: rtl;
+}
+.InvalidSelectBox>div {
+    min-height: 45px;
+    border: 3px solid red;
+}
+.InquiryModal {
+    width: 500px;
+    padding: 30px;
+}
+.ParcelName {
+    width: 70%;
+    height: 45px;
+    border: 1px solid #bbbcc3;
+    border-radius: 4px;
+    color: gray;
+}
+.ord-error-icon {
+    text-align: center;
+    color: red;
+    font-size: 50px !important;
+}
+.ord-error-cntnr {
+    border: 1px solid red;
+    width: 500px;
+    border-radius: 9px;
+}
+.ord-error-text {
+    transform: translate3d(0, 0, 0);
+    backface-visibility: hidden;
+    animation-name: shakeMe;
+    animation-duration: 5s;
+    animation-iteration-count: 1;
+    animation-timing-function: linear;
+    display: table;
+    cursor: pointer;
+}
+@keyframes FadeAnimation {
+    0% {
+        opacity: 1;
+        visibility: visible;
+    }
+    100% {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+.More {
+    width: 150px;
+    height: 35px;
+    background-color: transparent;
+    color: #007752;
+    text-align: center;
+    box-shadow: 2px 2px 6px grey;
+    cursor: pointer;
+    font-weight: bold;
+    border: 1px solid #007752;
+    display: table-cell;
+    vertical-align: middle;
+    border-radius: 9px;
+}
+.MoreCntnr {
+    padding: 5px;
+    display: table;
+}
+.AllParcels {
+    cursor: pointer;
+    display: flex;
+    color: #007752;
+    border: 1px solid #007752;
+    padding: 5px;
+    border-radius: 5px;
+    width: 100%;
+}
+.desk-fav-prcls {
+    display: block;
+}
+.small-fav-prcls {
+    display: none !important;
+}
+@media (max-width: 700px) {
+    .small-prcl-btns {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+    }
+    .desk-fav-prcls {
+        display: none !important;
+    }
+    .small-fav-prcls {
+        display: block !important;
+    }
+    .InquiryModal {
+        width: 600px !important;
+    }
+    .small-fav-prcls-btn {
+        width: 100% !important;
+    }
+    .small-org-inq-city {
+        padding-left: 0 !important;
+    }
+    .small-dest-inq-city {
+        padding-right: 0 !important;
+    }
+}
+@media (max-width: 499px) {
+    .small-prcl-btns {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+    }
+    .desk-fav-prcls {
+        display: none !important;
+    }
+    .small-fav-prcls {
+        display: block !important;
+    }
+    .InquiryModal {
+        width: 400px !important;
+    }
+    .small-fav-prcls-btn {
+        width: 100% !important;
+    }
+    .small-org-inq-city {
+        padding-left: 0 !important;
+    }
+    .small-dest-inq-city {
+        padding-right: 0 !important;
+    }
+}

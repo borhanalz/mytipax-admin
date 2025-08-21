@@ -1,0 +1,109 @@
+.ReceiverMap {
+    width: 100% !important;
+    height: 197px !important;
+    pointer-events: none;
+    opacity: 0.4;
+}
+.ReceiverMapCntnr {
+    border: 1px solid #007752;
+    width: 48%;
+}
+.ReceiverBtn {
+    color: #007752;
+    border: 1px solid #007752;
+    width: 12%;
+}
+.ReceiverBtn:hover {
+    background-color: #007752;
+    color: white;
+    width: 13%;
+}
+.OptionCols {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+.OptionContainer {
+    margin-top: 20px;
+    width: 50%;
+    height: 70px;
+    border: 1px solid white;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+}
+/* .OrderReceiverIcon {
+    font-size: 30px;
+    color: #007752;
+} */
+.SelectCntnr {
+    width: 100%;
+}
+.ReceiverSelectBox {
+    width: 50%;
+    z-index: 1000;
+    margin-right: 30%;
+    margin-left: 30%;
+}
+.SelectBox>div {
+    min-height: 35px;
+}
+.OrdReceiverParcelCntnr {
+    width: 100%;
+}
+.OptionCntnr {
+    width: 100%;
+}
+.ContainerClass {
+    padding: 1%;
+}
+.Inputs {
+    padding: 60px 60px 60px 60px;
+    width: 100%;
+    background-color: white;
+    border: 1px solid #007752;
+    border-bottom-left-radius: 9px;
+    border-bottom-right-radius: 9px;
+    margin-top: -20px;
+}
+.ReceiverForm {
+    width: 48%;
+}
+.AddressClass {
+    pointer-events: none;
+    opacity: 0.6;
+}
+.OrdReceiverBtnCntnr {
+    width: 100%;
+    display: flex;
+    padding-right: 30px;
+    padding-left: 30px;
+}
+.OrdReceiverBtn {
+    width: 100% !important;
+}
+@media (max-width: 700px) {
+    .ReceiverForm {
+        width: 90% !important;
+    }
+    .ReceiverMapCntnr {
+        width: 90% !important;
+    }
+    .Inputs {
+        padding: 10px!important;
+        padding-top: 20px!important;
+        padding-bottom: 20px!important;
+    }
+}
+@media (max-width: 499px) {
+    .ReceiverForm {
+        width: 98% !important;
+    }
+    .ReceiverMapCntnr {
+        width: 98% !important;
+    }
+    .Inputs {
+        padding: 10px!important;
+        padding-top: 20px!important;
+        padding-bottom: 20px!important;
+    }
+}

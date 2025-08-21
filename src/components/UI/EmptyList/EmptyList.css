@@ -1,0 +1,55 @@
+.EmptyContainer {
+    display: flex;
+    width: 40%;
+    justify-content: center;
+    padding: 30px;
+    border: 1px solid gray;
+    border-radius: 9px;
+    transform: translate3d(0, 0, 0);
+    backface-visibility: hidden;
+    animation-name: shakeMe;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+.EmptyIcon {
+    width: 100% !important;
+    font-size: 40px !important;
+}
+.EmptyText {
+    width: 100%;
+    padding-top: 10px;
+}
+  @keyframes shakeMe {
+      2%, 18% {
+          transform: translate3d(-5px, 0, 0);
+      }
+  
+      4%, 16% {
+          transform: translate3d(5px, 0, 0);
+      }
+  
+      6%, 10%, 14% {
+          transform: translate3d(-5px, 0, 0);
+      }
+  
+      8%, 12% {
+          transform: translate3d(5px, 0, 0);
+      }
+      
+      18.1% {
+          transform: translate3d(0px, 0, 0);
+      }
+  }
+  @media (max-width: 700px) {
+  .EmptyContainer {
+    width: 80%;
+    margin-top: 20px;
+}
+}
+@media (max-width: 499px) {
+    .EmptyContainer {
+        width: 80%;
+        margin-top: 20px;
+  }
+}

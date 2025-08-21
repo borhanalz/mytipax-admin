@@ -1,0 +1,21 @@
+.discount-form {
+    width: 50%;
+}
+input[type='checkbox']:checked:after {
+    filter: hue-rotate(0deg)
+}
+.parcel-type-btn {
+    width: 100% !important;
+}
+.parcel-types-cntnr {
+    width: 100% !important;
+    padding: 15px;
+    border: 1px solid #007752;
+    border-radius: 9px;
+}
+.parcel-type-cntnr {
+    padding: 15px;
+    background-color: #007752;
+    border-radius: 9px;
+    color: white;
+}

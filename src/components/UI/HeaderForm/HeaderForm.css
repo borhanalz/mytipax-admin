@@ -1,0 +1,17 @@
+.header-cntnr{
+    position: relative;
+    padding-bottom: 30px;
+}
+.header-brdr {
+    border-bottom: 3px solid #007752;;;
+}
+.text-header-cntnr {
+    position: absolute;
+    width: 100%;
+    top: -20px;
+}
+.text-header {
+    padding: 10px;
+    background-image: linear-gradient(#f7fafd, white);
+    font-size: 16px;
+}

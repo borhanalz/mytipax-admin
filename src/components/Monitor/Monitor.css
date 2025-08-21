@@ -1,0 +1,243 @@
+.FinalOrdIcon {
+    width: 40px !important;
+    font-size: 40px !important;
+    cursor: pointer;
+}
+
+.FinalOrderFadeOut {
+    opacity: 0;
+    height: 0 !important;
+    transition: visibility 0.2s, width 0.2s 0.2s, height 0.2s 0.2s, opacity 0.2s;
+    visibility: hidden;
+}
+
+.FinalOrderFadeIn {
+    opacity: 1;
+    transition: width 0.5s, height 0.5s, opacity 0.5s 0.5s;
+    width: 100% !important;
+}
+
+.FinalOrder {
+    width: 90%;
+    padding: 10px;
+    border: 3px solid gray;
+    border-radius: 9px;
+    padding-bottom: 10px;
+    background-color: white;
+    padding-bottom: 0;
+}
+
+.FinalTaeedOrder {
+    width: 90%;
+    padding: 10px;
+    border: 3px solid #ffb347;
+    border-radius: 9px;
+    padding-bottom: 10px;
+    background-color: white;
+    padding-bottom: 0;
+}
+
+.FinalTakhsisOrder {
+    width: 90%;
+    padding: 10px;
+    border: 3px solid #ffd800;
+    border-radius: 9px;
+    padding-bottom: 10px;
+    background-color: white;
+    padding-bottom: 0;
+}
+
+.FinalPickupOrder {
+    width: 90%;
+    padding: 10px;
+    border: 3px solid #1e90ff;
+    border-radius: 9px;
+    padding-bottom: 10px;
+    background-color: white;
+    padding-bottom: 0;
+}
+
+.FinalShobeOrder {
+    width: 90%;
+    padding: 10px;
+    border: 3px solid #39ff14;
+    border-radius: 9px;
+    padding-bottom: 10px;
+    background-color: white;
+    padding-bottom: 0;
+}
+
+.FinalTahvilOrder {
+    width: 90%;
+    padding: 10px;
+    border: 3px solid #059033;
+    border-radius: 9px;
+    padding-bottom: 10px;
+    background-color: white;
+    padding-bottom: 0;
+}
+
+.FinalCancelOrder {
+    width: 90%;
+    padding: 10px;
+    border: 3px solid #dc143c;
+    border-radius: 9px;
+    padding-bottom: 10px;
+    background-color: white;
+    padding-bottom: 0;
+}
+
+.display-row {
+    width: 30%;
+}
+
+.FinalTaeedHeader {
+    color: #ffb347;
+}
+
+.FinalTakhsisOrder {
+    color: #ffd800;
+}
+
+.FinalPickupOrder {
+    color: #1e90ff;
+}
+
+.FinalShobeHeader {
+    color: #39ff14;
+}
+
+.FinalTahvilHeader {
+    color: #059033;
+}
+
+.FinalCancelHeader {
+    color: #dc143c;
+}
+
+.FinalOrdBtn {
+    width: 140px;
+    font-size: 12px !important;
+    background-color: white;
+    color: gray;
+    border: none;
+    top: 5px;
+    height: 30px;
+}
+
+.TaeedBtn {
+    width: 140px;
+    font-size: 14px !important;
+    background-color: white;
+    color: #ffb347;
+    border: none;
+    top: 10px;
+    height: 40px;
+}
+
+.TakhsisBtn {
+    width: 140px;
+    font-size: 14px !important;
+    background-color: white;
+    color: #ffd800;
+    border: none;
+    top: 10px;
+    height: 40px;
+}
+
+.PickupBtn {
+    width: 140px;
+    font-size: 14px !important;
+    background-color: white;
+    color: #1e90ff;
+    border: none;
+    top: 10px;
+    height: 40px;
+}
+
+.ShobeBtn {
+    width: 140px;
+    font-size: 14px !important;
+    background-color: white;
+    color: #39ff14;
+    border: none;
+    top: 10px;
+    height: 40px;
+}
+
+.TahvilBtn {
+    width: 140px;
+    font-size: 14px !important;
+    background-color: white;
+    color: #059033;
+    border: none;
+    top: 10px;
+    height: 40px;
+}
+
+.CancelBtn {
+    width: 140px;
+    font-size: 14px !important;
+    background-color: white;
+    color: #dc143c;
+    border: none;
+    top: 10px;
+    height: 40px;
+}
+
+.HeaderIcon {
+    color: #fe7235;
+    cursor: pointer;
+}
+
+.icon-ord-cntnr {
+    display: table;
+}
+
+.icon-ord {
+    display: table-cell;
+    height: 100%;
+    vertical-align: middle;
+}
+
+@media (max-width: 700px) {
+    .FinalOrder {
+        width: 98% !important;
+    }
+
+    .FinalTaeedOrder {
+        width: 98% !important;
+        padding: 5px !important;
+    }
+
+    .FinalTakhsisOrder {
+        width: 98% !important;
+    }
+
+    .FinalPickupOrder {
+        width: 98% !important;
+    }
+
+    .FinalShobeOrder {
+        width: 98% !important;
+    }
+
+    .FinalTahvilOrder {
+        width: 98% !important;
+    }
+
+    .FinalCancelOrder {
+        width: 98% !important;
+    }
+
+    .small-f-ord-grid {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .small-cancel-btn {
+        flex: 0 0 40% !important;
+        max-width: 40% !important;
+    }
+}

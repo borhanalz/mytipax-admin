@@ -1,0 +1,134 @@
+.Option {
+    width: 90%;
+}
+.OptionCols {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+/* .OptionOrdIcon {
+    font-size: 30px;
+    color: #007752;
+} */
+
+.OptionBtnCntnr {
+    padding: 0 !important;
+    margin: 0;
+    display: flex;
+}
+.OptionBtn {
+    background-color: #007752;
+    width: 70%;
+    height: 100%;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    display: table;
+    cursor: pointer;
+    border-top-left-radius: 9px;
+    border-bottom-left-radius: 9px;
+}
+.OptionBtnText {
+    display: table-cell;
+    vertical-align: middle;
+}
+.OptionBtnRight {
+    width: 30%;
+    height: 100%;
+    direction: ltr;
+}
+.OptionArrowLeft {
+    width: 0; 
+    height: 0; 
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent; 
+    border-left:10px solid #007752; 
+    margin-top: 50%;
+    margin-bottom: 50%;
+  }
+  .OptionHeader {
+    height: 70px;
+    background-color: #007752;
+    width: 90%;
+    color: white;
+    text-align: center;
+    display: table;
+    border-top-right-radius: 9px;
+    border-top-left-radius: 9px;
+}
+.OptionHeaderText {
+    vertical-align: middle;
+    display: table-cell;
+}
+.OptionCols {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+.OptionCircle {
+  width: 50px;
+  height: 25px;
+  border-bottom-right-radius: 100px;
+  border-bottom-left-radius: 100px;
+  background-color: #007752;
+  padding-right: 12px;
+  padding-left: 12px;
+}
+.OptionArrowDown {
+    width: 0;
+    height: 0;
+    border-left: 12px solid transparent;
+    border-right: 12px solid transparent;
+    border-top: 12px solid white;
+  }
+.OptionBtnCntnr {
+    width: 100%;
+    justify-content: center;
+}
+.OptBtnCntnr {
+    width: 100%;
+    text-align: left;
+    padding-left: 5px;
+    display: table;
+    height: 100%;
+}
+.OptBtn {
+  background-color: #007752;
+  color: white;
+  width: 25%;
+  height: 40px;
+  text-align: center;
+  border-radius: 9px;
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  animation-name: shakeMe;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  display: table;
+  cursor: pointer;
+}
+.OptBtnText {
+  display: table-cell;
+  vertical-align: middle;
+}
+@keyframes shakeMe {
+    2%, 18% {
+        transform: translate3d(-5px, 0, 0);
+    }
+
+    4%, 16% {
+        transform: translate3d(5px, 0, 0);
+    }
+
+    6%, 10%, 14% {
+        transform: translate3d(-5px, 0, 0);
+    }
+
+    8%, 12% {
+        transform: translate3d(5px, 0, 0);
+    }
+    
+    18.1% {
+        transform: translate3d(0px, 0, 0);
+    }
+}

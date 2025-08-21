@@ -1,0 +1,172 @@
+.OptionCols {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+.opt-cntnr {
+    width: 90%;
+}
+.OrderOptionIcon {
+    font-size: 30px;
+    color: white;
+}
+
+.OptionBtnCntnr {
+    width: 100%;
+    justify-content: center;
+}
+.OptionBtnRight {
+    width: 30%;
+    height: 100%;
+    direction: ltr;
+}
+.ArrowLeft {
+    width: 0; 
+    height: 0; 
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent; 
+    border-left:10px solid #007752; 
+    margin-top: 50%;
+    margin-bottom: 50%;
+}
+.Arrow {
+    border: solid white;
+    border-width: 0 0 3px 3px;
+    display: inline-block;
+    padding: 6px;
+    -ms-transform: rotate(-45deg);
+    transform: rotate(45deg);
+    margin-top: 14px;
+    margin-bottom: 0px;
+}
+.ArrowCntnr {
+    width: 50%;
+    text-align: right;
+    padding-right: 5px;
+    display: table;
+    height: 100%;
+}
+.ArrowContent {
+    display: table-cell;
+    vertical-align: middle;
+}
+.OrderOptionBtnCntnr {
+    width: 100%;
+    text-align: left;
+    padding-left: 5px;
+    display: table;
+    height: 100%;
+}
+.OptionHeader {
+    height: 70px;
+    background-color: #007752;
+    width: 90%;
+    color: white;
+    text-align: center;
+    display: table;
+    border-top-right-radius: 9px;
+    border-top-left-radius: 9px;
+}
+.OrdOptionHeaderText {
+    vertical-align: middle;
+    display: table-cell;
+}
+.OrdOptionArrowDown {
+    width: 0;
+    height: 0;
+    border-left: 12px solid transparent;
+    border-right: 12px solid transparent;
+    border-top: 12px solid white;
+}
+.OrdOptionCircle {
+    width: 50px;
+    height: 25px;
+    border-bottom-right-radius: 100px;
+    border-bottom-left-radius: 100px;
+    background-color: #007752;
+    padding-right: 12px;
+    padding-left: 12px;
+}
+.OrderOptionBtn {
+    background-color: #007752;
+    color: white;
+    width: 25%;
+    height: 35px;
+    text-align: center;
+    border-radius: 9px;
+    transform: translate3d(0, 0, 0);
+    backface-visibility: hidden;
+    animation-name: shakeMe;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    display: table;
+    cursor: pointer;
+}
+.OrderOptionBtnText {
+    display: table-cell;
+    vertical-align: middle;
+}
+.option-login-modal {
+    width: 500px;
+}
+@keyframes shakeMe {
+    2%, 18% {
+        transform: translate3d(-5px, 0, 0);
+    }
+
+    4%, 16% {
+        transform: translate3d(5px, 0, 0);
+    }
+
+    6%, 10%, 14% {
+        transform: translate3d(-5px, 0, 0);
+    }
+
+    8%, 12% {
+        transform: translate3d(5px, 0, 0);
+    }
+
+    18.1% {
+        transform: translate3d(0px, 0, 0);
+    }
+}
+.OptionIcon {
+    color: #007752;
+    width: 80% !important;
+    height: 80%;
+}
+.OrderOptionIconCntnr {
+    margin-top: 50%;
+    margin-bottom: 50%;
+}
+.IconCntnrSingle {
+    padding: 10%;
+    border-radius: 50%;
+}
+@media (max-width: 700px) {
+
+    .OptionIcon {
+        display: none;
+    }
+    .OrderOptionIconCntnr {
+        display: none;
+    }
+    .IconCntnrSingle {
+        display: none;
+    }
+    .option-login-modal {
+        width: 400px;
+    }
+}
+@media (max-width: 499px) {
+
+    .OptionIcon {
+        display: none;
+    }
+    .OrderOptionIconCntnr {
+        display: none;
+    }
+    .IconCntnrSingle {
+        display: none;
+    }
+}

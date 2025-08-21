@@ -1,0 +1,61 @@
+.OrdersSearch {
+    width: 91% !important;
+}
+
+.OrdersBtn {
+    width: 100% !important;
+}
+
+.OrdersDates {
+    display: flex;
+    width: 50%;
+}
+
+.OrdersCities {
+    display: flex;
+    width: 100%;
+}
+
+.OrdersSelectBox>div {
+    min-height: 35px;
+}
+
+.show-row {
+    width: 90%;
+}
+
+.OrdersModal {
+    width: 1000px;
+}
+
+.OrdersExport {
+    border: 1px solid #007752;
+    padding: 5px;
+    width: 100px;
+    border-radius: 9px;
+    background-color: #007752;
+    color: white;
+}
+
+.dtls-modal {
+    min-width: 1300px;
+}
+
+@media (max-width: 499px) {
+    .OrdersCities {
+        display: contents !important;
+    }
+
+    .OrdersModal {
+        width: 400px;
+    }
+
+    .OrdersDates {
+        display: contents !important;
+        width: 100% !important;
+    }
+
+    .dtls-modal {
+        width: 400px;
+    }
+}

@@ -1,0 +1,23 @@
+.svg {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    fill: white;
+}
+
+.svgCircleBg {
+    fill: none;
+}
+
+.svgCircle {
+    background-color: white;
+}
+.svgCircleText {
+   font-size: 2rem;
+    text-anchor: middle;
+    fill: #007752;
+    font-weight: bold;
+}
+.Text {
+    font-size: 20px;
+}

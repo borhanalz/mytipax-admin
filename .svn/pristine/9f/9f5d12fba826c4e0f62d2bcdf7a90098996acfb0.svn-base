@@ -1,0 +1,87 @@
+.FaqCntnr {
+    font-family:'iranyekan' !important;
+    font-size: 12px !important;
+}
+.EditModal {
+    width: 1000px;
+}
+.FaqTextarea {
+    width: 90%;
+    border-radius: 9px;
+    padding: 10px;
+    border: 1px solid gray;
+}
+.FaqSelectBox {
+    width: 40%;
+    background-color: #fff !important;
+}
+.FaqSelectBox>div {
+    min-height: 35px;
+    background-color: #fff !important;
+}
+.GeneralBtn {
+    width: 80%;
+    text-align: left;
+}
+.Add {
+    width: 50px;
+    float: left;
+    color: #fe7235 !important;
+}
+.FaqIcon {
+    width: 40px !important;
+    font-size: 30px !important;
+    border: 3px solid #fe7235;
+    height: 40px !important;
+    border-radius: 50%;
+    color: #fe7235;
+    cursor: pointer;
+}
+.FaqModal {
+    width: 500px;
+}
+.Empty {
+    width: 40%;
+    padding: 10px;
+    border: 1px solid #007752;
+    border-radius: 9px;
+    background-color: #007752;
+    color: white;
+}
+.ModalContent {
+    width: 800px;
+    overflow: hidden;
+}
+@media (max-width: 700px) {
+    .ModalContent {
+        width: 400px !important;
+    }
+    .FaqModal {
+        width: 400px !important;
+    }
+    .EditModal {
+        width: 400px !important;
+    }
+}
+@media (max-width: 499px) {
+    .ModalContent {
+        width: 400px !important;
+    }
+    .FaqModal {
+        width: 400px !important;
+    }
+    .EditModal {
+        width: 400px !important;
+    }
+}
+@media (max-width: 400px) {
+    .ModalContent {
+        width: 350px !important;
+    }
+    .FaqModal {
+        width: 350px !important;
+    }
+    .EditModal {
+        width: 350px !important;
+    }
+}

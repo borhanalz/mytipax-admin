@@ -1,0 +1,54 @@
+.NavigationItem a:hover {
+	color: gray;
+	text-decoration: none;
+}
+
+.NavigationItem a:active,
+.NavigationItem a.active {
+    color: #ec7505;
+	text-decoration: none;
+}
+
+@media (min-width:500px) {
+	.NavigationItem {
+		margin: 0;
+		height: 100%;
+		width: 15%;
+        align-items: center;
+		text-align: center;
+		display: table;
+	}
+	
+	.NavigationItem a {
+		color: gray;
+		height: 100%;
+		padding: 16px 10px;
+		display: table-cell;
+		vertical-align: middle;
+	}
+
+	.NavigationItem a:hover {
+		color: gray;
+        text-decoration: none;
+    }
+	
+	.NavigationItem a:active,
+	.NavigationItem a.active {
+		background-color: white;
+		color: #ec7505;
+	}
+}
+	.NavigationItem {
+		width: 200px;
+		padding: 10px;
+		color: gray;
+		font-size: 14px;
+		cursor: pointer;
+		padding-right: 25px;
+	}
+	.NavigationItem a {
+		color: gray;
+		font-size: 14px;
+		cursor: pointer;
+	}
+	

@@ -1,0 +1,6 @@
+.discount-form {
+    width: 50%;
+}
+input[type='checkbox']:checked:after {
+    filter: hue-rotate(0deg)
+}

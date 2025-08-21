@@ -1,0 +1,349 @@
+.fadeOut{
+    opacity:0;
+    height: 0 !important;
+    transition: visibility 0.5s,width 0.5s 0.5s, height 0.5s 0.5s, opacity 0.5s;
+    visibility: hidden;
+}
+.fadeIn{
+    opacity:1;
+    transition: width 0.5s, height 0.5s, opacity 0.5s 0.5s;
+    width: 100% !important;
+}
+.TabSelectedParcel {
+    background-color: white !important;
+    display: inline-grid;
+    bottom: -1px;
+    position: relative;
+    list-style: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    border-top-right-radius: 5px !important;
+    border-top-left-radius: 5px !important;
+    top: 0;
+    width: 130px;
+    height: 130px;
+    color: #1d3557 !important;
+    font-weight: bold;
+    left: 10px;
+}
+.TabSelectedEnvelope {
+    background-color: white !important;
+    border-color: #aaa;
+    display: inline-grid;
+    border: none !important;
+    bottom: -1px;
+    position: relative;
+    list-style: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    border-top-right-radius: 5px !important;
+    border-top-left-radius: 5px !important;
+    top: 0;
+    width: 130px;
+    height: 130px;
+    color: gray !important;
+    font-weight: bold;
+    right: 10px;
+}
+.order-receiver-btn {
+    z-index: 1000;
+}
+.TabEnvelope {
+    display: inline-grid;
+    border: 1px solid transparent;
+    bottom: -1px;
+    position: relative;
+    list-style: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    top: 0;
+    width: 130px;
+    height: 130px;
+    color: white;
+    font-weight: bold;
+    background-color: #1d3557;
+    border: 1px solid white;
+    border-bottom: none !important;
+    border-top-right-radius: 5px !important;
+    border-top-left-radius: 5px !important;
+    right: 10px;
+}
+.TabParcel {
+    display: inline-grid;
+    border: 1px solid transparent;
+    bottom: -1px;
+    position: relative;
+    list-style: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    top: 0;
+    width: 130px;
+    height: 130px;
+    color: white;
+    font-weight: bold;
+    background-color: #1d3557;
+    border: 1px solid white;
+    border-bottom: none !important;
+    border-top-right-radius: 5px !important;
+    border-top-left-radius: 5px !important;
+    left: 10px;
+}
+.TabListParcel {
+    margin: 0;
+    padding-right: 2px;
+    border-top-left-radius: 5px !important;
+    border-top-right-radius: 5px !important;
+    display: contents;
+}
+.TabListEnvelope {
+    margin: 0;
+    padding-right: 2px;
+    border-top-left-radius: 5px !important;
+    border-top-right-radius: 5px !important;
+    display: contents;
+
+}
+.AddParcel {
+    width: 40%;
+    height: 40px;
+    background-color: #007752;
+    color: white;
+    border-radius: 9px;
+}
+                    
+.RegisterParcelCntnr {
+    width: 70%;
+}
+.OrderMapCntnr {
+    width: 90%;
+    height: 70%;
+    padding: 3px;
+    border-radius: 5px;
+}
+.ContactCntnr {
+    padding: 10px;
+    display: flex;
+}
+.ParcelInfo {
+    background-color: white;
+    padding: 30px;
+    border-radius: 5px;
+}
+.ParcelTypeIcon {
+    font-size: 50px;
+    text-align: center;
+}
+.ParcelTypeText {
+    font-size: 14px;
+    text-align: center;
+}
+.ProgressWrapper {
+    display: inline-block;
+    background: #f8f8f8;
+    border-radius: 10px;
+    height: 10px;
+    width: 580px;
+  }
+  
+  .DemoCss .ProgressInner {
+    border-radius: 10px;
+    background: #007752;
+    height: 10px;
+    transition: width 400ms cubic-bezier(0.08, 0.82, 0.17, 1);
+  }
+  
+  .ProgressInfo {
+    display: inline-block;
+    margin-left: 10px;
+    font-size: 12px;
+    color: #999;
+  }
+  .ErrorModal {
+    padding: 30px;
+    color: red;
+    width: 400px;
+    height: 100px;
+    text-align: center;
+  }
+  .More {
+    width: 150px;
+    height: 35px;
+    background-color: transparent;
+    color: #007752;
+    text-align: center;
+    box-shadow: 2px 2px 6px grey;
+    cursor: pointer;
+    font-weight: bold;
+    border: 1px solid #007752;
+    display: table-cell;
+    vertical-align: middle;
+    border-radius: 9px;
+  }
+  .MoreCntnr {
+      padding: 5px;
+      display: table;
+  }
+  .OrderModal {
+      width: 400px;
+      height: 500px;
+      overflow-y: auto;
+      overflow-x: hidden;
+  }
+  .AllContacts {
+    cursor: pointer;
+    display: flex;
+    color: #007752;
+    border: 1px solid #007752;
+    padding: 5px;
+    border-radius: 5px;
+    width: 400px;
+  }
+  .OrgDestCntnr {
+    width: 100%;
+    background-color: white;
+    color: white;
+    text-align: center;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    border: 1px solid #007752;
+    border-bottom-right-radius: 9px;
+    border-bottom-left-radius: 9px;
+    margin-top: -20px;
+  }
+  .OrgDestForm {
+    width: 98%;
+  }
+  .RegOrderSelectBox {
+      width: 90%;
+  }
+  .RegOrderSelectBox>div {
+      min-height: 35px;
+      color: black;
+      z-index: 1000;
+  }
+  .ContactModal {
+    width: 400px;
+    padding: 30px;
+    overflow: hidden;
+  }
+  .ContactName {
+    width: 70%;
+    height: 45px;
+    border: 1px solid #bbbcc3;
+    border-radius: 4px;
+    color: gray;
+}
+.WithoutLatLng {
+    width: 80%;
+}
+.small-fav-cntcts {
+    display: none !important;
+}
+
+.order-receiver-wl-cntnr {
+    position: absolute;
+    direction: ltr;
+    left: 18px;
+}
+.ShowOrgDestMap {
+    height: 200px !important
+}
+@media (max-width: 700px) {
+    .desk-fav-cntcts {
+        display: none !important;
+}
+.small-fav-cntcts {
+    display: block !important;
+}
+.small-ord-city {
+    width: 80% !important;
+    max-width: 80% !important;
+    flex: 0 0 50% !important;
+}
+.small-city-cntnr {
+    width: 100% !important;
+    padding: 0 !important;
+}
+.RegOrderSelectBox {
+    width: 100% !important;
+}
+.small-ord-more-cntcs {
+    width: 50% !important;
+    max-width: 50% !important;
+    top: -10px;
+}
+.order-receiver-btn {
+    width: 50% !important;
+    max-width: 50% !important;
+}
+.order-receiver-w-l {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 100% !important;
+    margin-right: 16px !important;
+}
+.order-receiver-wl-cntnr {
+    position: inherit !important;
+    direction: ltr !important;
+    left: 0 !important;
+}
+.ErrorModal {
+  width: 600px !important;
+}
+.OrderModal {
+    width: 600px !important;
+}
+.ContactModal {
+    width: 600px !important;
+}
+}
+@media (max-width: 499px) {
+.desk-fav-cntcts {
+    display: none !important;
+}
+.small-fav-cntcts {
+    display: block !important;
+}
+.small-ord-city {
+    width: 80% !important;
+    max-width: 80% !important;
+    flex: 0 0 50% !important;
+}
+.small-city-cntnr {
+    width: 100% !important;
+    padding: 0 !important;
+}
+.RegOrderSelectBox {
+    width: 100% !important;
+}
+.small-ord-more-cntcs {
+    width: 50% !important;
+    max-width: 50% !important;
+    top: -10px;
+}
+.order-receiver-btn {
+    width: 50% !important;
+    max-width: 50% !important;
+}
+.order-receiver-w-l {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 100% !important;
+    margin-right: 16px !important;
+}
+.order-receiver-wl-cntnr {
+    position: inherit !important;
+    direction: ltr !important;
+    left: 0 !important;
+    padding-right: 40px !important;
+}
+.ErrorModal {
+  width: 400px !important;
+}
+.OrderModal {
+  width: 400px !important;
+}
+.ContactModal {
+  width: 400px !important;
+}
+}

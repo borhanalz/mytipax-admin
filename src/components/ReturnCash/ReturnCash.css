@@ -1,0 +1,17 @@
+.return-row {
+    margin-top: 15px;
+    width: 98%;
+    border: 1px solid #007752;
+    padding: 15px;
+    border-radius: 9px;
+}
+
+.bank-card-num {
+    margin-top: 15px;
+    width: 98%;
+    background-color: #007752;
+    border: 1px solid #007752;
+    color: white;
+    padding: 15px;
+    border-radius: 9px;
+}

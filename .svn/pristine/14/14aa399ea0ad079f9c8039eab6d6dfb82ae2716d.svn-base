@@ -1,0 +1,6 @@
+.ParcelFormCntnr{
+    padding: 10px;
+    padding-top: 20px;
+    border: 1px solid gray;
+    border-radius: 9px;
+}

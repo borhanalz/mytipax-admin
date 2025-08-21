@@ -1,0 +1,86 @@
+.pick-up-cntnr {
+    margin-top: 10px;
+    width: 100%;
+    border: 1px solid white;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+    border-radius: 9px;
+    padding: 0px;
+    height: 20px;
+}
+.pickup-head-desc {
+    color: #007752;
+    font-weight: bold;
+}
+.pickup-amount {
+    font-weight: bold;
+}
+.pickup-desc {
+    padding: 5px;
+}
+.container-pickup {
+    display: flex !important;
+    position: relative;
+    margin-bottom: 0;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+.container-pickup input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+.checkmark-pickup {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 20px;
+    width: 20px;
+    background-color: #eee;
+    border-radius: 50%;
+}
+/* On mouse-over, add a grey background color */
+.container-pickup:hover input ~ .checkmark-pickup {
+    background-color: #ec7505;
+}
+
+/* When the radio button is checked, add a blue background */
+.container-pickup input:checked ~ .checkmark-pickup {
+    background-color: #ec7505;
+}
+
+/* Create the indicator (the dot/circle - hidden when not checked) */
+.checkmark-pickup:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+/* Show the indicator (dot/circle) when checked */
+.container-pickup input:checked ~ .checkmark-pickup:after {
+    display: block;
+}
+
+/* Style the indicator (dot/circle) */
+.container-pickup .checkmark-pickup:after {
+    top: 6px;
+    left: 6px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: white;
+}
+@media (max-width: 700px) {
+    .pick-up-cntnr {
+        width: 100% !important;
+    }
+}
+@media (max-width: 499px) {
+    .pick-up-cntnr {
+        width: 100% !important;
+    }
+}

@@ -1,0 +1,57 @@
+.Account {
+    width: 90%;
+    padding: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: 1px solid gray;
+    border-radius: 9px;
+    background-color: white;
+}
+
+.AccountBtn {
+    width: 100%;
+    height: 30px !important;
+}
+
+.block-account {
+    color: red;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 8px;
+}
+
+@media (max-width: 700px) {
+    .Account {
+        width: 98% !important;
+    }
+
+    .small-acc-col {
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+        width: 50% !important;
+    }
+
+    .small-acc-btn {
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+        width: 50% !important;
+    }
+}
+
+@media (max-width: 499px) {
+    .Account {
+        width: 98% !important;
+    }
+
+    .small-acc-col {
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+        width: 50% !important;
+    }
+
+    .small-acc-btn {
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+        width: 50% !important;
+    }
+}

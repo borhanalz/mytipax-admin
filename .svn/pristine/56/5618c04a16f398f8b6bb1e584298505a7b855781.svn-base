@@ -1,0 +1,59 @@
+.Form {
+  width: 92% !important;
+  padding: 20px;
+  border: 1px solid #007752;
+  border-bottom-right-radius: 9px;
+  border-bottom-left-radius: 9px;
+  background-color: white;
+}
+
+.SearchHeader {
+  width: 92%;
+  padding: 10px;
+  background-color: #007752;
+  color: white;
+  border: 1px solid #007752;
+  border-top-right-radius: 9px;
+  border-top-left-radius: 9px;
+}
+
+.SearchHeaderClose {
+  width: 90%;
+  padding: 10px;
+  background-color: #007752;
+  color: white;
+  border: 1px solid #007752;
+  border-radius: 9px;
+}
+
+.IconLeft {
+  float: left;
+  cursor: pointer;
+}
+
+.SearchFadeOut {
+  opacity: 0;
+  height: 0 !important;
+  transition: visibility 0.2s, width 0.2s 0.2s, height 0.2s 0.2s, opacity 0.2s;
+  visibility: hidden;
+}
+
+.SearchFadeIn {
+  opacity: 1;
+  transition: width 0.5s, height 0.5s, opacity 0.5s 0.5s;
+  width: 100%;
+}
+
+@media (max-width: 700px) {
+  .Form {
+    width: 98% !important;
+  }
+
+  .SearchHeader {
+    width: 98% !important;
+  }
+
+  .SearchHeaderClose {
+    width: 98% !important;
+  }
+}

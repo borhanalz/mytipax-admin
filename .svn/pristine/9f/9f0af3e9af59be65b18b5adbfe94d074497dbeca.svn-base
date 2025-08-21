@@ -1,0 +1,305 @@
+.MapMapContainer {
+    width: 100%;
+    height: 300px ;
+}
+.MapInputClose {
+    transition: visibility 0.3s,width 0.3s 0.3s, height 0.3s 0.3s, opacity 0.3s;
+    visibility: hidden;
+}
+.MapInputOpenHide {
+    /* opacity:1;
+    transition: width 0.3s, height 0.3s, opacity 0.3s 0.3s;
+    z-index: 800;
+    position: relative;
+    font-size: 18px;
+    border: none;
+    border-top-left-radius: 9px;
+    border-bottom-left-radius: 9px; */
+    /* position: inherit; */
+    display: none;
+    z-index: 800;
+    height: 40px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    width: 150px;
+}
+.marker-icon {
+    font-size: 40px !important;
+    width: 40px !important;
+    color: gray;
+}
+.MapInputOpen {
+    /* opacity:1;
+    z-index: 800;
+    position: relative;
+    font-size: 18px;
+    border: none;
+    border-top-left-radius: 9px;
+    border-bottom-left-radius: 9px; */
+    /* transition: width 0.3s, height 0.3s, opacity 0.3s 0.3s; */
+    position: inherit;
+    z-index: 800;
+    height: 40px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    width: 150px;
+}
+.MapIcon {
+    font-size: 20px;
+}
+.MapIconCntnr {
+    z-index: 800;
+    position: relative;
+    font-size: 20px;
+    background-color: white;
+    padding: 4px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.MapResultCntnr {
+    position: relative;
+    z-index: 800;
+    width: 197px;
+    background-color: white;
+    right: 20px;
+}
+.MapSelectBox {
+    width: 200px;
+    font-size: 12px;
+}
+.MapSearch li {
+    background-color: white;
+    color: #0077ff;
+    display: -webkit-box;
+    padding: 3px;
+    border: 1px solid #0077ff;
+    border-radius: 3px;
+}
+
+.MapSearch {
+    z-index: 800;
+    color: gray;
+    padding: 4px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    font-size: 40px !important;
+    background-color: white;
+}
+.MapOptionCntnr {
+    position: inherit;
+    z-index: 800;
+    width: 50%;
+}
+.MapOptionList {
+    color: gray;
+    z-index: 800;
+    margin-right: 12%;
+}
+.MapOptions {
+    text-align: right;
+    padding: 3%;
+    background-color: white;
+    border: 1px solid #0077ff;
+    border-radius: 4px;
+    color: #0077ff;
+}
+.map-container{
+    position: relative;
+    width: 300px;
+    height: 400px;
+}
+.map-marker-centered{
+    /* background-image: url(/img/marker.png) no-repeat; */
+    width: 50px;
+    height: 60px;
+    position: absolute;
+    z-index: 2;
+    left: calc(50% - 25px);
+    top: calc(50% - 60px);
+    transition: all 0.4s ease;
+}
+.person-map {
+    color: #FE110D;
+    font-size: 40px !important;
+    width: 40px;
+    height: 40px;
+}
+.school-map-icon {
+    color: #FE110D;
+    font-size: 45px !important;
+    width: 45px;
+    height: 45px;
+}
+.choose-ord {
+    width: 100%;
+    background-color: #FE110D;
+    color: white;
+    border-radius: 9px;
+    font-size: 12px;
+    font-family:'iranyekan' !important;
+}
+.popup-map {
+    font-family:'iranyekan' !important;
+}
+.locker-map-cntnr {
+    width: 97% !important;
+    padding: 10px !important;
+    background-color: white !important;
+}
+.marker-ksk {
+    width: 40px !important;
+    height: 40px !important;
+    font-size: 40px !important;
+    color: #f29100;
+}
+.map-lckr-row {
+    width: 80%;
+    padding: 10px;
+    padding-bottom: 20px;
+    background-color: #E6E7E8;
+    color: #111183;
+    border: 1px solid #111183;
+    min-width: 900px;
+}
+.map-ord-row {
+    width: 90%;
+    padding: 10px;
+    padding-top: 0px;
+    padding-bottom: 15px;
+    background-color: white;
+    border: 1px solid #111183;
+    color: #111183;
+}
+.map-lck-tp-row {
+    width: 90%;
+    padding: 10px;
+    padding-top: 0px;
+    padding-bottom: 15px;
+    background-color: white;
+    border: 1px solid #FE110D;
+    color: #FE110D;
+}
+.map-ord-number {
+    width: 30%;
+    background-color: #111183;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    text-align: center;
+    padding: 3px;
+    color: white;
+}
+.map-empty-ords { 
+    border: 1px solid #111183;
+    padding: 3px;
+    border-radius: 100px;
+}
+.map-lckrs-row { 
+    width: 80%;
+    padding: 15px;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 9px;
+}
+.map-ksk-icon {
+    color: #007752;
+    font-weight: bold;
+}
+.ksk-lckr-col {
+    width: 11.10%;
+}
+.map-lckrs-cntnr {
+    margin-right: auto;
+    margin-left: auto;
+}
+.map-lckr-col-empty {
+    padding: 10px;
+    text-align: center;
+    background-color: #0ddd4b;
+    color: white;
+    font-size: 14px;
+    height: 40px;
+}
+.map-lckr-col-full {
+    padding: 10px;
+    text-align: center;
+    background-color: red;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    height: 40px;
+}
+.map-lckr-has-ord {
+    padding: 10px;
+    text-align: center;
+    background-color: #ff7c00;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    height: 40px;
+}
+.leaflet-div-icon {
+    background: transparent !important;
+    border: none !important;
+}
+.popup-cntnr {
+    width: 150px;
+}
+.popup-row {
+    cursor: pointer;
+    font-family:'iranyekan' !important;
+}
+.marker-cluster-small div {
+    background-color: #111183 !important;
+    color: white;
+}
+.choose-lckr {
+    width: 100%;
+    min-height: 30px;
+    text-align: center;
+    background-color: #f29100;
+    color: white;
+    display: table;
+    border-radius: 9px;
+}
+.choose-lckr-text {
+    display: table-cell;
+    vertical-align: middle;
+}
+.lckr-info-cntnr {
+    background-color: #007752;
+    color: white;
+    width: 95%;
+    text-align: center;
+    padding: 8px;
+    border-radius: 9px;
+    font-weight: bold;
+}
+@media (max-width: 700px) {
+    .MapOptionCntnr {
+        position: inherit;
+        z-index: 800;
+        width: 100%;
+    }
+    .locker-map-cntnr {
+        width: 90% !important;
+    }
+    .ksk-lckr-col {
+        width: 33%;
+    }
+    .map-lckr-row {
+        min-width: 95%;
+    }
+}
+@media (max-width: 499px) {
+    .MapOptionCntnr {
+        position: inherit;
+        z-index: 800;
+        width: 100%;
+    }
+    .ksk-lckr-col {
+        width: 50%;
+    }
+    .map-lckr-row {
+        min-width: 95%;
+    }
+}

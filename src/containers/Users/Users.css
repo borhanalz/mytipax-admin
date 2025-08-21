@@ -1,0 +1,36 @@
+.UserSearch {
+    width: 80%;
+    padding: 20px;
+}
+.UserGeneralBtn {
+    width: 90%;
+    text-align: left;
+}
+.UserIcon {
+    width: 40px !important;
+    font-size: 30px !important;
+    border: 3px solid #fe7235;
+    height: 40px !important;
+    border-radius: 50%;
+    color: #fe7235;
+    cursor: pointer;
+}
+.Add {
+    width: 50px;
+    float: left;
+    color: #fe7235 !important;
+}
+.UserChangeState {
+    width: 450px;
+    padding: 30px;
+}
+@media (max-width: 499px) {
+    .UserChangeState {
+        width: 400px;
+    }
+}
+@media (max-width: 400px) {
+    .UserChangeState {
+        width: 350px;
+    }
+}

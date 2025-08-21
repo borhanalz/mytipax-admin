@@ -1,0 +1,9 @@
+.last-mile-row {
+    width: 91%;
+    padding: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: 1px solid gray;
+    border-radius: 9px;
+    background-color: white;
+}

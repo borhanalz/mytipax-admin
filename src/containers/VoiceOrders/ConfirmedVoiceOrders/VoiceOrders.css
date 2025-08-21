@@ -1,0 +1,16 @@
+.Dates {
+    display: flex;
+    width: 66.5%;
+}
+.voice-orders-search {
+    width: 80%;
+}
+@media (max-width: 499px) {
+    .Dates {
+        display: contents !important;
+        width: 100% !important;
+    }
+    .voice-orders-search {
+        width: 100%;
+    }
+}

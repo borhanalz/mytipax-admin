@@ -1,0 +1,17 @@
+.dc-form {
+    width: 70%;
+}
+
+input[type='checkbox']:checked:after {
+    filter: hue-rotate(0deg)
+}
+
+.disable-form {
+    pointer-events: none;
+    opacity: 0.9;
+}
+
+.enable-button {
+    pointer-events: auto !important;
+    opacity: 1 !important;
+}

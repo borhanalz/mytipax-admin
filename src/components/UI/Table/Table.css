@@ -1,0 +1,28 @@
+.table .MuiListItemIcon-root {
+    z-index: 1000099;
+    font-family: 'iranyekan' !important;
+}
+
+.table .MuiTableCell-root {
+    font-family: 'iranyekan' !important;
+    padding: 4px !important
+        /* height: 20px; */
+        /* background-color: white; */
+}
+
+.table .MuiIconButton-root {
+    display: inline-flex !important;
+}
+
+.table .MuiList-root .MuiButtonBase-root {
+    float: 'right';
+    font-family: 'iranyekan' !important;
+}
+
+.table .MuiFormLabel-root {
+    font-family: 'iranyekan' !important;
+}
+
+.MuiTab-wrapper {
+    font-family: 'iranyekan' !important;
+}

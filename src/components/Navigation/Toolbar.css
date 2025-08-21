@@ -1,0 +1,150 @@
+.Toolbar {
+    height: 100px;
+    width: 100%;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background-color: #2d3834;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+    direction: rtl;
+    box-shadow: 0px 0px 4px grey;
+    z-index: 98;
+}
+
+.Toolbar nav {
+    height: 100%;
+    width: 90%;
+}
+
+.Logo {
+    height: 80%;
+}
+
+.Small {
+    display: none;
+}
+
+@media (max-width: 499px) {
+    .DesktopOnly {
+        display: none;
+    }
+
+    .RetriveCntnr {
+        display: none;
+    }
+
+    .User {
+        width: 28%;
+        padding-top: 6%;
+    }
+
+    .mainMenuWrap {
+        display: none;
+    }
+
+    .Small {
+        display: block;
+    }
+}
+
+
+
+@media (max-width: 1900px) {
+    .sectionHeader {
+        background-size: auto !important;
+    }
+}
+
+.sectionHeader {
+    position: relative;
+    height: 200px;
+    /* background: url(../../assets/images/nav.png) center top no-repeat; */
+    background: #e7edf7;
+    border-bottom-left-radius: 20%;
+    border-bottom-right-radius: 20%;
+    background-attachment: fixed;
+    background-repeat: no-repeat !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: center top !important;
+    position: relative !important;
+    padding-top: 0 !important;
+    z-index: 1;
+}
+
+.section {
+    width: 100%;
+}
+
+.content {
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 1200px;
+}
+
+.mainMenuWrap {
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+
+.TrackingBtnCntnr {
+    width: 30%;
+    height: 35px;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.TrackingBtn {
+    height: 35px;
+    border: 1px solid #f29100 !important;
+    color: white !important;
+    background-color: #f29100 !important;
+    width: 80px;
+    text-align: center;
+    border-top-left-radius: 9px;
+    border-bottom-left-radius: 9px;
+    height: 45px;
+}
+
+.RetriveCntnr {
+    width: 40%;
+}
+
+.User {
+    width: 28%;
+    padding-top: 15px;
+    padding-right: 37px;
+    padding-left: 37px;
+}
+
+.RetriveInput {
+    width: 60%;
+}
+
+.RetriveInput>div>div {
+    height: 35px;
+}
+
+.RetriveInput input {
+    border-radius: 9px !important;
+    border-top-left-radius: 0 !important;
+    border-bottom-left-radius: 0 !important;
+}
+
+.UserInfo {
+    margin-right: 250px;
+    color: white;
+}
+
+@media (max-width: 700px) {
+    .UserInfo {
+        margin-right: 210px;
+        color: white;
+    }
+}

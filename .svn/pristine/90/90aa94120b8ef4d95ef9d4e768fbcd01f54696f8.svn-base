@@ -1,0 +1,12 @@
+.IconWarning {
+color: #ec7505;
+font-size: 50px !important;
+}
+.IconError {
+color: red;
+font-size: 50px !important;
+}
+.IconSuccess {
+color: #007752;
+/* font-size: 50px !important; */
+}
