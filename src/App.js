@@ -52,6 +52,7 @@ import Container from "./containers/VoiceOrders/Container";
 import CancelBatchOrders from "./containers/CancelBatchOrders/CancelBatchOrders";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+import MissionsAndRewardsManagement from "./containers/MissionsAndRewardsManagement/MissionsAndRewardsManagement";
 
 const App = () => {
   const [token, setToken] = useState("");
@@ -159,6 +160,7 @@ const App = () => {
             <Route path="/Carrier-tariff" component={CarrierTariffManagement} />
             <Route path="/Pickup_Orders" component={PickupOrders} />
             <Route path="/Cancel_Batch_Orders" component={CancelBatchOrders} />
+            <Route path="/Missions-Rewards-Management" component={MissionsAndRewardsManagement} />
             <Route
               path="/Carier-Orders-Report"
               component={CarierOrdersReport}

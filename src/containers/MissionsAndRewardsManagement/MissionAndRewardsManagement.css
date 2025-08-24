@@ -1,0 +1,14 @@
+.pickupTable {
+    width: 100%;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 9px;
+    border-collapse: unset !important;
+}
+
+.pickupTd {
+    background-color: #007752;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+}

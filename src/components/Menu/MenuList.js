@@ -186,6 +186,10 @@ const MenuList = (props) => {
     history.push("/Return-cash");
     setSelected("/Return-cash");
   };
+  const goToMissionsAndRewardsManagement = (event) => {
+    history.push("/Missions-Rewards-Management");
+    setSelected("/Missions-Rewards-Management");
+  };
   const goChangePass = (event) => {
     childRef.current.openModal();
   };
@@ -1026,6 +1030,26 @@ const MenuList = (props) => {
         </div>
       ) : (
         ""
+      )}
+      {permission != null && permission.includes("MISSION_READ") ? (
+          <div
+              onClick={goToMissionsAndRewardsManagement}
+              className={
+                selected == "/Missions-Rewards-Management" ? "selectedListItems" : "listItems"
+              }
+          >
+            <div style={{ height: "100%" }}>
+              {" "}
+              <div className="row h-100">
+                <div className="iconCntnr">
+                  <Money className="icon" />
+                </div>
+                <div className={toggleTextClass}>مدیریت ماموریت و جوایز</div>
+              </div>
+            </div>
+          </div>
+      ) : (
+          ""
       )}
       <div
         onClick={goChangePass}
